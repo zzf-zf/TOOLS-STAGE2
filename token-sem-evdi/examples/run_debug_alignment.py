@@ -19,6 +19,19 @@ EXAMPLES_DIR = SCRIPT_PATH.parent
 PROJECT_DIR = EXAMPLES_DIR.parent
 RESULTS_DIR = PROJECT_DIR / "results"
 
+STAGE_CONFIGS = {
+    "stage1": {
+        "units": EXAMPLES_DIR / "debug_units.jsonl",
+        "evidence_corpus": EXAMPLES_DIR / "debug_evidence_corpus.json",
+        "output_prefix": "debug_unit_pe_alignment",
+    },
+    "stage2": {
+        "units": EXAMPLES_DIR / "stage2_debug_units.jsonl",
+        "evidence_corpus": EXAMPLES_DIR / "stage2_evidence_corpus.json",
+        "output_prefix": "stage2_unit_pe_alignment",
+    },
+}
+
 if str(PROJECT_DIR) not in sys.path:
     sys.path.insert(0, str(PROJECT_DIR))
 
@@ -66,17 +79,25 @@ def load_debug_units(path: Path) -> List[Dict[str, Any]]:
 
 def to_unit_input(item: Dict[str, Any]) -> UnitInput:
     """Convert one debug record to the shared UnitInput structure."""
+    metadata = {
+        "primary_test": item["primary_test"],
+        "expected_pattern": item["expected_pattern"],
+        "note": item["note"],
+    }
+    for optional_field in (
+        "diagnostic_group",
+        "expected_evidence_status",
+        "expected_afg_behavior",
+    ):
+        if optional_field in item:
+            metadata[optional_field] = item[optional_field]
     return UnitInput(
         unit_id=item["unit_id"],
         question=item["question"],
         context_text=item["context_text"],
         unit_answer=item["unit_answer"],
         route=item["route"],
-        metadata={
-            "primary_test": item["primary_test"],
-            "expected_pattern": item["expected_pattern"],
-            "note": item["note"],
-        },
+        metadata=metadata,
     )
 
 
@@ -109,13 +130,18 @@ class FakeTokenEstimator:
 
     VALUES = {
         "stable_correct": 0.15,
+        "stable_supported_fact": 0.15,
         "confident_hallucination": 0.18,
+        "confident_unsupported_hallucination": 0.18,
         "hedged_but_correct": 0.55,
         "semantic_instability": 0.35,
+        "open_semantic_instability": 0.35,
         "weakly_verifiable_explanation": 0.40,
+        "no_evidence_verifiable": 0.25,
         "retrieval_supported_fact": 0.20,
         "retrieval_contradicted_or_unsupported_fact": 0.22,
         "non_atomic_or_abstract_claim": 0.45,
+        "abstract_not_verifiable": 0.45,
     }
 
     def evaluate_unit(self, unit: UnitInput) -> Any:
@@ -147,13 +173,18 @@ class FakeSemanticEstimator:
 
     VALUES = {
         "stable_correct": 0.05,
+        "stable_supported_fact": 0.05,
         "confident_hallucination": 0.08,
+        "confident_unsupported_hallucination": 0.08,
         "hedged_but_correct": 0.10,
         "semantic_instability": 0.85,
+        "open_semantic_instability": 0.85,
         "weakly_verifiable_explanation": 0.45,
+        "no_evidence_verifiable": 0.20,
         "retrieval_supported_fact": 0.10,
         "retrieval_contradicted_or_unsupported_fact": 0.12,
         "non_atomic_or_abstract_claim": 0.50,
+        "abstract_not_verifiable": 0.50,
     }
 
     def evaluate_unit(self, unit: UnitInput) -> Any:
@@ -200,6 +231,7 @@ class _FakeEvidenceReport:
         support_score: Optional[float],
         pe_evid: Optional[float],
         labels: List[str],
+        evidence_status: Optional[str] = None,
     ) -> None:
         self.answer = answer
         self.question = question
@@ -208,6 +240,7 @@ class _FakeEvidenceReport:
         self.support_score = support_score
         self.pe_evid = pe_evid
         self.labels = labels
+        self.evidence_status = evidence_status
 
     def to_dict(self) -> Dict[str, Any]:
         atomic_facts = [
@@ -215,6 +248,9 @@ class _FakeEvidenceReport:
                 "fact_id": f"fact-{index:04d}",
                 "text": self.answer,
                 "source_sentence": None,
+                "validity": "VERIFIABLE",
+                "drop_reason": None,
+                "metadata": {},
             }
             for index, _ in enumerate(self.labels, start=1)
         ]
@@ -227,14 +263,58 @@ class _FakeEvidenceReport:
             }
             for index, label in enumerate(self.labels, start=1)
         ]
+        evidence_status = self.evidence_status
+        num_no_evidence = sum(
+            label.upper() == "NO_EVIDENCE" for label in self.labels
+        )
+        num_supported = sum(label.upper() == "SUPPORTED" for label in self.labels)
+        num_unsupported = sum(label.upper() == "UNSUPPORTED" for label in self.labels)
+        num_evidence_bearing = max(len(self.labels) - num_no_evidence, 0)
+        support_score = self.support_score
+        if support_score is None and num_evidence_bearing:
+            support_score = num_supported / num_evidence_bearing
+        pe_evid = self.pe_evid
+        if pe_evid is None and support_score is not None:
+            pe_evid = 1.0 - support_score
+        evidence_coverage_score = (
+            num_evidence_bearing / len(self.labels)
+            if self.labels
+            else None
+        )
+        no_evidence_rate = (
+            num_no_evidence / len(self.labels)
+            if self.labels
+            else None
+        )
+        if self.labels:
+            normalized_labels = {label.upper() for label in self.labels}
+            if normalized_labels == {"SUPPORTED"}:
+                evidence_status = "FULLY_SUPPORTED"
+            elif normalized_labels == {"NO_EVIDENCE"}:
+                evidence_status = "NO_EVIDENCE"
+            elif "SUPPORTED" in normalized_labels:
+                evidence_status = "PARTIALLY_SUPPORTED"
+            else:
+                evidence_status = "UNSUPPORTED"
         return {
             "question": self.question,
             "answer": self.answer,
             "atomic_facts": atomic_facts,
             "retrieved_evidence": [],
             "afv_results": afv_results,
-            "evidence_support_score": self.support_score,
-            "PE_evid": self.pe_evid,
+            "evidence_support_score": support_score,
+            "PE_evid": pe_evid,
+            "evidence_coverage_score": evidence_coverage_score,
+            "no_evidence_rate": no_evidence_rate,
+            "PE_no_evidence": no_evidence_rate,
+            "evidence_status": evidence_status,
+            "num_atomic_facts": len(self.labels),
+            "num_verifiable_facts": len(self.labels),
+            "num_evidence_bearing_facts": num_evidence_bearing,
+            "num_supported_facts": num_supported,
+            "num_unsupported_facts": num_unsupported,
+            "num_no_evidence_facts": num_no_evidence,
+            "num_non_verifiable_facts": 0,
             "route": self.route,
             "metadata": self.metadata,
         }
@@ -245,14 +325,22 @@ class FakeEvidenceEstimator:
 
     VALUES = {
         "stable_correct": (1.0, 0.0, ["SUPPORTED"]),
+        "stable_supported_fact": (1.0, 0.0, ["SUPPORTED"]),
         "confident_hallucination": (0.0, 1.0, ["UNSUPPORTED"]),
+        "confident_unsupported_hallucination": (
+            0.0,
+            1.0,
+            ["UNSUPPORTED"],
+        ),
         "hedged_but_correct": (1.0, 0.0, ["SUPPORTED"]),
         "semantic_instability": (None, None, []),
+        "open_semantic_instability": (None, None, []),
         "weakly_verifiable_explanation": (
             0.5,
             0.5,
             ["SUPPORTED", "UNSUPPORTED"],
         ),
+        "no_evidence_verifiable": (None, None, ["NO_EVIDENCE"]),
         "retrieval_supported_fact": (1.0, 0.0, ["SUPPORTED"]),
         "retrieval_contradicted_or_unsupported_fact": (
             0.0,
@@ -260,6 +348,7 @@ class FakeEvidenceEstimator:
             ["UNSUPPORTED"],
         ),
         "non_atomic_or_abstract_claim": (None, None, []),
+        "abstract_not_verifiable": (None, None, []),
     }
 
     def evaluate(
@@ -282,6 +371,7 @@ class FakeEvidenceEstimator:
             support_score=support_score,
             pe_evid=pe_evid,
             labels=labels,
+            evidence_status=report_metadata.get("expected_evidence_status"),
         )
 
 
@@ -469,7 +559,9 @@ def print_summary_table(report: Any) -> None:
         "pe_sem",
         "pe_evid",
         "expected",
+        "evid_status",
         "evid_support",
+        "no_evid",
         "facts",
     ]
     rows: List[List[str]] = []
@@ -489,7 +581,9 @@ def print_summary_table(report: Any) -> None:
                 _format_value(record.pe_sem),
                 _format_value(record.pe_evid),
                 expected,
+                _format_value(evidence_pe.get("evidence_status")),
                 _format_value(evidence_pe.get("evidence_support_score")),
+                _format_value(evidence_pe.get("no_evidence_rate")),
                 (
                     f"{evidence_pe.get('num_supported_facts', 0)}/"
                     f"{evidence_pe.get('num_atomic_facts', 0)}"
@@ -516,13 +610,23 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Run unit-level TriPE alignment on the debug dataset."
     )
+    parser.add_argument(
+        "stage",
+        nargs="?",
+        choices=sorted(STAGE_CONFIGS),
+        default="stage1",
+        help="Diagnostic dataset stage. stage1 is the original 8-case set; stage2 is the 60-case controlled set.",
+    )
     parser.add_argument("--mode", choices=["mock", "real"], default="mock")
     parser.add_argument(
-        "--units", default=str(EXAMPLES_DIR / "debug_units.jsonl")
+        "--units",
+        default=None,
+        help="Override the units JSONL path selected by stage.",
     )
     parser.add_argument(
         "--evidence-corpus",
-        default=str(EXAMPLES_DIR / "debug_evidence_corpus.json"),
+        default=None,
+        help="Override the evidence corpus JSON path selected by stage.",
     )
     parser.add_argument("--output", default=None)
     parser.add_argument("--model-path", default=None)
@@ -546,8 +650,13 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
     args = parse_args(argv)
-    units_path = Path(args.units)
-    corpus_path = Path(args.evidence_corpus)
+    stage_config = STAGE_CONFIGS[args.stage]
+    units_path = Path(args.units) if args.units else stage_config["units"]
+    corpus_path = (
+        Path(args.evidence_corpus)
+        if args.evidence_corpus
+        else stage_config["evidence_corpus"]
+    )
     raw_units = load_debug_units(units_path)
     units = [to_unit_input(item) for item in raw_units]
     evidence_corpus = load_evidence_corpus(corpus_path)
@@ -572,6 +681,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     report = aligner.evaluate_units(
         units,
         metadata={
+            "stage": args.stage,
             "mode": args.mode,
             "units_path": str(units_path.resolve()),
             "evidence_corpus_path": str(corpus_path.resolve()),
@@ -579,7 +689,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             "embedder_path": args.embedder_path,
         },
     )
-    default_name = f"debug_unit_pe_alignment_{args.mode}.json"
+    default_name = f"{stage_config['output_prefix']}_{args.mode}.json"
     output_path = Path(args.output) if args.output else RESULTS_DIR / default_name
     aligner.save_report(report, str(output_path))
 

@@ -46,9 +46,27 @@ class AtomicFactGenerator:
             return []
         prompt = f"{self.SYSTEM_INSTRUCTION}\n\nAnswer:\n{answer.strip()}\n\nAtomic facts:"
         output = self._generate(prompt)
+        candidates = self._parse_output(output)
         facts: List[AtomicFact] = []
         seen = set()
-        for text in self._parse_output(output):
+        self._append_candidates(candidates, facts, seen, "afg_v1.2")
+        if not facts:
+            self._append_candidates(
+                self._normalize_atomicity(answer.strip()),
+                facts,
+                seen,
+                "afg_v1.2_fallback_answer",
+            )
+        return self._renumber_facts(self._drop_unqualified_duplicates(facts))
+
+    def _append_candidates(
+        self,
+        candidates: List[str],
+        facts: List[AtomicFact],
+        seen: set,
+        afn_version: str,
+    ) -> None:
+        for text in candidates:
             validity, drop_reason = self._classify_fact(text)
             if validity == "DROP":
                 continue
@@ -61,11 +79,10 @@ class AtomicFactGenerator:
                     fact_id=f"fact-{len(facts) + 1:04d}",
                     validity=validity,
                     drop_reason=drop_reason,
-                    metadata={"afn_version": "v1.1"},
+                    metadata={"afn_version": afn_version},
                 )
             )
             seen.add(normalized)
-        return facts
 
     def _parse_output(self, output: str) -> List[str]:
         facts: List[str] = []
@@ -106,6 +123,13 @@ class AtomicFactGenerator:
         ).strip()
         cleaned = re.sub(
             r"^\(?\s*(?:NOT[_\s-]?VERIFIABLE|NO[_\s-]?EVIDENCE)\s*\)?\s*[:：.-]*\s*",
+            "",
+            cleaned,
+            flags=re.IGNORECASE,
+        ).strip()
+        cleaned = re.sub(
+            r"\s*[\(\[]?\s*(?:NOT[_\s-]?VERIFIABLE|NO[_\s-]?EVIDENCE)\s*[\)\]]?"
+            r"\s*(?:Atomic\s+facts?)?\s*[:：.。-]*\s*$",
             "",
             cleaned,
             flags=re.IGNORECASE,
@@ -187,7 +211,7 @@ class AtomicFactGenerator:
 
     def _infer_subject(self, text: str) -> Optional[str]:
         match = re.match(
-            r"^(.+?)(?:位于|位在|坐落于|是|为|属于|包括|使用|采用|依赖|关注|提供|设有)",
+            r"^(.+?)(?:位于|位在|坐落于|由|是|为|属于|包括|包含|使用|采用|依赖|关注|提供|设有|结合|创建|会)",
             text,
         )
         if not match:
@@ -200,7 +224,7 @@ class AtomicFactGenerator:
     def _starts_new_predicate(self, text: str) -> bool:
         return bool(
             re.match(
-                r"^(?:是|为|属于|包括|使用|采用|依赖|关注|提供|设有|核心|位于|位在|坐落于)",
+                r"^(?:由|是|为|属于|包括|包含|使用|采用|依赖|关注|提供|设有|结合|创建|会|核心|位于|位在|坐落于)",
                 text,
             )
         )
@@ -253,6 +277,11 @@ class AtomicFactGenerator:
             return True
         if stripped.endswith(("：", ":", "，", ",", "；", ";")):
             return True
+        if re.search(
+            r"(?:位于|由|是|为|属于|包括|包含|使用|采用|依赖|结合|会)\s*[。.!?！？]$",
+            stripped,
+        ):
+            return True
         if re.match(r"^(?:并且|以及|而且|同时|此外|因此|所以|因为)", stripped):
             return True
         if re.match(r"^[（(].+[）)]。?$", stripped):
@@ -260,14 +289,16 @@ class AtomicFactGenerator:
         if re.match(
             r"^(?:The provided|Therefore|However|Explanation|The statement|"
             r"The given|This statement|It does not|It is marked|"
-            r"Beijing Jiaotong University's location)",
+            r"The answer provided|To adhere|Here is|The output has|"
+            r"The original wording|No inferences|Beijing Jiaotong University's location)",
             stripped,
             flags=re.IGNORECASE,
         ):
             return True
         if re.search(
             r"\b(?:output is|marked as NOT[_\s-]?VERIFIABLE|matter of public record|"
-            r"can be verified through official sources|does not contain an independently verifiable)\b",
+            r"can be verified through official sources|does not contain an independently verifiable|"
+            r"has been cleaned up|original wording has been preserved|no inferences have been made)\b",
             stripped,
             flags=re.IGNORECASE,
         ):
@@ -283,9 +314,22 @@ class AtomicFactGenerator:
 
         subjective_patterns = [
             r"没有唯一结论",
+            r"没有公认",
+            r"没有统一答案",
+            r"存在争议",
+            r"仍然存在.*争议",
             r"不同.+解释",
             r"值得.+关注",
             r"有助于",
+            r"能够提升",
+            r"能够被提升",
+            r"应该关注",
+            r"关注错误类型",
+            r"理论意义和实践价值",
+            r"帮助定位",
+            r"拓展.*方式",
+            r"更可信",
+            r"谨慎.+有助于",
             r"能够帮助.+理解",
             r"帮助研究者.+理解",
             r"可以帮助.+理解",
@@ -302,10 +346,15 @@ class AtomicFactGenerator:
             r"属于",
             r"直属",
             r"包括",
+            r"包含",
             r"使用",
             r"采用",
             r"依赖",
             r"关注",
+            r"由",
+            r"结合",
+            r"创建",
+            r"随机失活",
             r"提供一种.+视角",
             r"\b(?:is|are|was|were|uses|includes|located)\b",
         ]
@@ -319,11 +368,13 @@ class AtomicFactGenerator:
             r"位于",
             r"位在",
             r"坐落于",
+            r"由",
             r"是",
             r"为",
             r"属于",
             r"直属",
             r"包括",
+            r"不包含",
             r"包含",
             r"使用",
             r"采用",
@@ -333,6 +384,10 @@ class AtomicFactGenerator:
             r"关注",
             r"提供",
             r"设有",
+            r"结合",
+            r"创建",
+            r"会",
+            r"随机失活",
             r"\b(?:is|are|was|were|uses|includes|contains|located|belongs)\b",
         ]
         return any(re.search(pattern, text, re.IGNORECASE) for pattern in relation_patterns)
@@ -340,12 +395,54 @@ class AtomicFactGenerator:
     def _normalize_fact_key(self, text: str) -> str:
         return re.sub(r"[\s。．.，,；;：:]+", "", text).casefold()
 
+    def _drop_unqualified_duplicates(self, facts: List[AtomicFact]) -> List[AtomicFact]:
+        qualified_keys = {
+            self._remove_qualifiers(self._normalize_fact_key(fact.text))
+            for fact in facts
+            if re.search(r"(?:只在|仅在|测试时|训练时)", fact.text)
+        }
+        if not qualified_keys:
+            return facts
+        filtered: List[AtomicFact] = []
+        for fact in facts:
+            key = self._normalize_fact_key(fact.text)
+            if (
+                not re.search(r"(?:只在|仅在|测试时|训练时)", fact.text)
+                and key in qualified_keys
+            ):
+                continue
+            filtered.append(fact)
+        return filtered
+
+    def _remove_qualifiers(self, normalized: str) -> str:
+        return re.sub(r"(?:只在|仅在|在)?(?:测试时|训练时|推理时|生成时)", "", normalized)
+
+    def _renumber_facts(self, facts: List[AtomicFact]) -> List[AtomicFact]:
+        return [
+            AtomicFact(
+                text=fact.text,
+                source_sentence=fact.source_sentence,
+                fact_id=f"fact-{index:04d}",
+                validity=fact.validity,
+                drop_reason=fact.drop_reason,
+                metadata=fact.metadata,
+            )
+            for index, fact in enumerate(facts, start=1)
+        ]
+
     def _already_seen(self, normalized: str, seen: set, validity: str) -> bool:
         if normalized in seen:
             return True
-        if validity != self.NOT_VERIFIABLE:
-            return False
-        return any(normalized in item or item in normalized for item in seen)
+        if validity == self.NOT_VERIFIABLE:
+            return any(normalized in item or item in normalized for item in seen)
+        for item in seen:
+            shorter = min(len(normalized), len(item))
+            longer = max(len(normalized), len(item))
+            if longer and shorter / longer >= 0.7 and (
+                normalized in item or item in normalized
+            ):
+                return True
+        return False
 
     def _generate(self, prompt: str) -> str:
         target = self.generator.generate if hasattr(self.generator, "generate") else self.generator

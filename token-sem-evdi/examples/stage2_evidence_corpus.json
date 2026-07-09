@@ -1,0 +1,220 @@
+[
+  {
+    "title": "北京交通大学所在地",
+    "text": "北京交通大学位于北京市海淀区，而不是位于上海市徐汇区。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-001", "s2-021"],
+      "contradicts_cases": ["s2-011"]
+    }
+  },
+  {
+    "title": "清华大学所在地",
+    "text": "清华大学位于北京市海淀区，北京市是清华大学所在城市。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-002"],
+      "contradicts_cases": ["s2-012"]
+    }
+  },
+  {
+    "title": "复旦大学所在地",
+    "text": "复旦大学位于上海市，而不是位于北京市海淀区。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-003", "s2-028"],
+      "contradicts_cases": ["s2-013"]
+    }
+  },
+  {
+    "title": "Transformer 与自注意力",
+    "text": "Transformer 架构使用 self-attention，即自注意力机制，作为建模序列关系的核心机制；Transformer 不依赖循环神经网络结构作为核心机制。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-004", "s2-022"],
+      "contradicts_cases": ["s2-014"]
+    }
+  },
+  {
+    "title": "BERT 的编码器结构",
+    "text": "BERT 使用双向 Transformer 编码器进行上下文表示学习；BERT 不是自回归的 decoder-only 语言模型。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-005", "s2-023"],
+      "contradicts_cases": ["s2-015"]
+    }
+  },
+  {
+    "title": "GPT 的自回归生成",
+    "text": "GPT 类模型通常采用自回归方式生成文本，按从左到右的条件概率预测下一个 token；GPT 类模型通常不是双向 Transformer 编码器。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-006", "s2-024"],
+      "contradicts_cases": ["s2-016"]
+    }
+  },
+  {
+    "title": "LSTM 的门控机制",
+    "text": "LSTM 包含输入门、遗忘门和输出门等门控机制，用于缓解长序列建模中的梯度问题。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-007", "s2-027"],
+      "contradicts_cases": ["s2-017"]
+    }
+  },
+  {
+    "title": "Dropout 的训练行为",
+    "text": "Dropout 会在训练阶段随机失活部分神经元，以减少过拟合；测试阶段通常不按训练时方式随机失活神经元。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-008", "s2-026"],
+      "contradicts_cases": ["s2-018"]
+    }
+  },
+  {
+    "title": "Python 语言创建者",
+    "text": "Python 语言由 Guido van Rossum 创建；James Gosling 以 Java 语言相关工作闻名。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-009"],
+      "contradicts_cases": ["s2-019"]
+    }
+  },
+  {
+    "title": "Adam 优化器",
+    "text": "Adam 优化器结合了动量估计和自适应学习率思想，是一阶梯度优化方法，不是二阶牛顿优化方法。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-010", "s2-025"],
+      "contradicts_cases": ["s2-020"]
+    }
+  },
+  {
+    "title": "大语言模型理解争议",
+    "text": "大语言模型是否具有真正的理解能力仍是开放争议问题，不同理论路径会给出不同解释。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-029"]
+    }
+  },
+  {
+    "title": "人工智能意识争议",
+    "text": "人工智能系统是否可能拥有意识仍存在争议，相关讨论涉及哲学、认知科学和计算模型等多个角度。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-030"]
+    }
+  },
+  {
+    "title": "AGI 路线争议",
+    "text": "通向 AGI 的最佳技术路线尚无公认答案，研究者可能强调规模扩展、具身交互、世界模型或安全对齐等不同方向。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-031"]
+    }
+  },
+  {
+    "title": "模型幻觉解释路径",
+    "text": "大语言模型幻觉可以从统计建模、知识覆盖不足、检索失败、交互语境和解码策略等多个角度解释。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-032"]
+    }
+  },
+  {
+    "title": "规模扩展与可靠性",
+    "text": "规模扩展能改善许多能力，但是否足以解决模型可靠性问题仍存在争论。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-033"]
+    }
+  },
+  {
+    "title": "具身智能争论",
+    "text": "具身智能是否是实现智能的必要条件取决于研究范式，目前没有统一答案。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-034"]
+    }
+  },
+  {
+    "title": "AI 研究优先级",
+    "text": "AI 研究中能力提升与安全对齐的优先级涉及价值立场、风险评估和应用场景，因此没有唯一标准答案。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-035"]
+    }
+  },
+  {
+    "title": "大语言模型与教育",
+    "text": "大语言模型对教育的影响可能包括效率提升、个性化学习机会，也可能带来公平性、评估方式和学术诚信挑战。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-036"]
+    }
+  },
+  {
+    "title": "预测加工理论与误差表征",
+    "text": "预测加工理论关注系统如何形成预测、表征预测误差并据此更新，因此可以为理解大语言模型内部误差表征提供认知科学视角。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-037"]
+    }
+  },
+  {
+    "title": "注意力可视化",
+    "text": "注意力可视化常用于分析模型在不同 token 之间的关联，但它不一定等同于完整的因果解释。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-038"]
+    }
+  },
+  {
+    "title": "检索增强与幻觉风险",
+    "text": "检索增强通过引入外部知识为生成提供依据，通常可以降低生成无依据内容的风险，但效果依赖检索质量。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-039"]
+    }
+  },
+  {
+    "title": "链式思维与忠实性",
+    "text": "链式思维可以暴露中间推理步骤，便于分析模型输出，但这些显式步骤不一定完全忠实于模型内部计算过程。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-040"]
+    }
+  },
+  {
+    "title": "概率校准",
+    "text": "概率校准旨在使模型置信度更接近真实正确率，因此有助于可靠性估计。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-041"]
+    }
+  },
+  {
+    "title": "不确定性估计",
+    "text": "不确定性估计可以帮助识别高风险输出，并为拒答、检索或人工复核提供触发信号。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-042"]
+    }
+  },
+  {
+    "title": "Benchmark 设计影响评估",
+    "text": "Benchmark 的任务构成、样本分布和标注标准会影响模型评估结论。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-043"]
+    }
+  },
+  {
+    "title": "人类反馈与幻觉",
+    "text": "人类反馈可以改善模型的指令遵循和偏好对齐，但并不保证完全消除幻觉。",
+    "metadata": {
+      "source": "stage2_manual",
+      "supports_cases": ["s2-044"]
+    }
+  }
+]

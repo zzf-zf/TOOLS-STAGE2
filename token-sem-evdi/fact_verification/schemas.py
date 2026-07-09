@@ -65,11 +65,11 @@ class VerificationReport:
 
     @property
     def evidence_support_score(self) -> Optional[float]:
-        """Fraction of verifiable atomic facts labelled SUPPORTED."""
-        verifiable_items = self.verifiable_validations
-        if not verifiable_items:
+        """Fraction of evidence-bearing verifiable facts labelled SUPPORTED."""
+        evidence_bearing_items = self.evidence_bearing_validations
+        if not evidence_bearing_items:
             return None
-        return sum(item.supported for item in verifiable_items) / len(verifiable_items)
+        return sum(item.supported for item in evidence_bearing_items) / len(evidence_bearing_items)
 
     @property
     def pe_evid(self) -> Optional[float]:
@@ -82,12 +82,44 @@ class VerificationReport:
         return [
             item.fact
             for item in self.verifiable_validations
-            if not item.supported
+            if item.label.upper() == "UNSUPPORTED"
         ]
 
     @property
     def verifiable_validations(self) -> List[FactValidation]:
         return [item for item in self.validations if item.fact.verifiable]
+
+    @property
+    def evidence_bearing_validations(self) -> List[FactValidation]:
+        return [
+            item
+            for item in self.verifiable_validations
+            if item.label.upper() != "NO_EVIDENCE"
+        ]
+
+    @property
+    def no_evidence_validations(self) -> List[FactValidation]:
+        return [
+            item
+            for item in self.verifiable_validations
+            if item.label.upper() == "NO_EVIDENCE"
+        ]
+
+    @property
+    def evidence_coverage_score(self) -> Optional[float]:
+        verifiable_items = self.verifiable_validations
+        if not verifiable_items:
+            return None
+        return len(self.evidence_bearing_validations) / len(verifiable_items)
+
+    @property
+    def no_evidence_rate(self) -> Optional[float]:
+        coverage = self.evidence_coverage_score
+        return None if coverage is None else 1.0 - coverage
+
+    @property
+    def pe_no_evidence(self) -> Optional[float]:
+        return self.no_evidence_rate
 
     @property
     def non_verifiable_facts(self) -> List[AtomicFact]:
@@ -99,6 +131,16 @@ class VerificationReport:
             return "NO_ATOMIC_FACTS"
         if not self.verifiable_validations:
             return "NO_VERIFIABLE_FACTS"
+        labels = {
+            item.label.upper()
+            for item in self.verifiable_validations
+        }
+        if labels == {"NO_EVIDENCE"}:
+            return "NO_EVIDENCE"
+        if "NO_EVIDENCE" in labels and "UNSUPPORTED" in labels:
+            return "MIXED_UNSUPPORTED_NO_EVIDENCE"
+        if "NO_EVIDENCE" in labels and "SUPPORTED" in labels:
+            return "SUPPORTED_WITH_MISSING_EVIDENCE"
         if self.evidence_support_score == 1.0:
             return "FULLY_SUPPORTED"
         if self.evidence_support_score == 0.0:
@@ -150,15 +192,21 @@ class VerificationReport:
             "afv_results": afv_results,
             "evidence_support_score": self.evidence_support_score,
             "PE_evid": self.pe_evid,
+            "evidence_coverage_score": self.evidence_coverage_score,
+            "no_evidence_rate": self.no_evidence_rate,
+            "PE_no_evidence": self.pe_no_evidence,
             "evidence_status": self.evidence_status,
             "num_atomic_facts": len(self.validations),
             "num_verifiable_facts": len(self.verifiable_validations),
+            "num_evidence_bearing_facts": len(self.evidence_bearing_validations),
             "num_supported_facts": sum(
-                item.supported for item in self.verifiable_validations
+                item.supported for item in self.evidence_bearing_validations
             ),
             "num_unsupported_facts": sum(
-                not item.supported for item in self.verifiable_validations
+                item.label.upper() == "UNSUPPORTED"
+                for item in self.evidence_bearing_validations
             ),
+            "num_no_evidence_facts": len(self.no_evidence_validations),
             "num_non_verifiable_facts": len(self.non_verifiable_facts),
             "route": self.route,
             "metadata": self.metadata,

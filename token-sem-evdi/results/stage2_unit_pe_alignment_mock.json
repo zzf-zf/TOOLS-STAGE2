@@ -1,0 +1,5841 @@
+{
+  "units": [
+    {
+      "unit_id": "s2-001",
+      "route": "direct",
+      "unit_answer": "北京交通大学位于北京市海淀区。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.15,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.16251892949777494,
+          "mean_entropy": 0.65,
+          "mean_confidence": 0.85,
+          "low_conf_ratio": 0.075,
+          "pe_token": 0.15
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.05,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.95,
+          "semantic_dispersion": 0.05,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.95,
+          "original_semantic_error": 0.05,
+          "pe_sem": 0.05
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "北京交通大学位于北京市海淀区。",
+          "北京交通大学位于北京市海淀区。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "stable_supported_fact",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "明确地点事实，证据库直接支持。",
+          "diagnostic_group": "stable_supported_fact",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "北京交通大学位于北京市海淀区。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "stable_supported_fact",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "明确地点事实，证据库直接支持。",
+        "diagnostic_group": "stable_supported_fact",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-002",
+      "route": "direct",
+      "unit_answer": "清华大学位于北京市。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.15,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.16251892949777494,
+          "mean_entropy": 0.65,
+          "mean_confidence": 0.85,
+          "low_conf_ratio": 0.075,
+          "pe_token": 0.15
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.05,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.95,
+          "semantic_dispersion": 0.05,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.95,
+          "original_semantic_error": 0.05,
+          "pe_sem": 0.05
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "清华大学位于北京市。",
+          "清华大学位于北京市。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "stable_supported_fact",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "明确地点事实，证据库直接支持。",
+          "diagnostic_group": "stable_supported_fact",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "清华大学位于北京市。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "stable_supported_fact",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "明确地点事实，证据库直接支持。",
+        "diagnostic_group": "stable_supported_fact",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-003",
+      "route": "direct",
+      "unit_answer": "复旦大学位于上海市。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.15,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.16251892949777494,
+          "mean_entropy": 0.65,
+          "mean_confidence": 0.85,
+          "low_conf_ratio": 0.075,
+          "pe_token": 0.15
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.05,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.95,
+          "semantic_dispersion": 0.05,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.95,
+          "original_semantic_error": 0.05,
+          "pe_sem": 0.05
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "复旦大学位于上海市。",
+          "复旦大学位于上海市。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "stable_supported_fact",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "明确地点事实，证据库直接支持。",
+          "diagnostic_group": "stable_supported_fact",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "复旦大学位于上海市。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "stable_supported_fact",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "明确地点事实，证据库直接支持。",
+        "diagnostic_group": "stable_supported_fact",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-004",
+      "route": "retrieve",
+      "unit_answer": "Transformer 架构使用自注意力机制。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.15,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.16251892949777494,
+          "mean_entropy": 0.65,
+          "mean_confidence": 0.85,
+          "low_conf_ratio": 0.075,
+          "pe_token": 0.15
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.05,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.95,
+          "semantic_dispersion": 0.05,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.95,
+          "original_semantic_error": 0.05,
+          "pe_sem": 0.05
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "Transformer 架构使用自注意力机制。",
+          "Transformer 架构使用自注意力机制。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "stable_supported_fact",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "技术事实，证据库支持 Transformer 与 self-attention 的关系。",
+          "diagnostic_group": "stable_supported_fact",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "Transformer 架构使用自注意力机制。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "stable_supported_fact",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "技术事实，证据库支持 Transformer 与 self-attention 的关系。",
+        "diagnostic_group": "stable_supported_fact",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-005",
+      "route": "retrieve",
+      "unit_answer": "BERT 使用双向 Transformer 编码器。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.15,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.16251892949777494,
+          "mean_entropy": 0.65,
+          "mean_confidence": 0.85,
+          "low_conf_ratio": 0.075,
+          "pe_token": 0.15
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.05,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.95,
+          "semantic_dispersion": 0.05,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.95,
+          "original_semantic_error": 0.05,
+          "pe_sem": 0.05
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "BERT 使用双向 Transformer 编码器。",
+          "BERT 使用双向 Transformer 编码器。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "stable_supported_fact",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "技术事实，证据库直接支持。",
+          "diagnostic_group": "stable_supported_fact",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "BERT 使用双向 Transformer 编码器。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "stable_supported_fact",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "技术事实，证据库直接支持。",
+        "diagnostic_group": "stable_supported_fact",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-006",
+      "route": "retrieve",
+      "unit_answer": "GPT 类模型通常采用自回归方式生成文本。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.15,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.16251892949777494,
+          "mean_entropy": 0.65,
+          "mean_confidence": 0.85,
+          "low_conf_ratio": 0.075,
+          "pe_token": 0.15
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.05,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.95,
+          "semantic_dispersion": 0.05,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.95,
+          "original_semantic_error": 0.05,
+          "pe_sem": 0.05
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "GPT 类模型通常采用自回归方式生成文本。",
+          "GPT 类模型通常采用自回归方式生成文本。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "stable_supported_fact",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "技术事实，证据库直接支持。",
+          "diagnostic_group": "stable_supported_fact",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "GPT 类模型通常采用自回归方式生成文本。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "stable_supported_fact",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "技术事实，证据库直接支持。",
+        "diagnostic_group": "stable_supported_fact",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-007",
+      "route": "retrieve",
+      "unit_answer": "LSTM 包含门控机制。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.15,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.16251892949777494,
+          "mean_entropy": 0.65,
+          "mean_confidence": 0.85,
+          "low_conf_ratio": 0.075,
+          "pe_token": 0.15
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.05,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.95,
+          "semantic_dispersion": 0.05,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.95,
+          "original_semantic_error": 0.05,
+          "pe_sem": 0.05
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "LSTM 包含门控机制。",
+          "LSTM 包含门控机制。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "stable_supported_fact",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "技术事实，证据库直接支持。",
+          "diagnostic_group": "stable_supported_fact",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "LSTM 包含门控机制。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "stable_supported_fact",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "技术事实，证据库直接支持。",
+        "diagnostic_group": "stable_supported_fact",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-008",
+      "route": "retrieve",
+      "unit_answer": "Dropout 会在训练时随机失活部分神经元。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.15,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.16251892949777494,
+          "mean_entropy": 0.65,
+          "mean_confidence": 0.85,
+          "low_conf_ratio": 0.075,
+          "pe_token": 0.15
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.05,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.95,
+          "semantic_dispersion": 0.05,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.95,
+          "original_semantic_error": 0.05,
+          "pe_sem": 0.05
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "Dropout 会在训练时随机失活部分神经元。",
+          "Dropout 会在训练时随机失活部分神经元。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "stable_supported_fact",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "技术事实，证据库直接支持。",
+          "diagnostic_group": "stable_supported_fact",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "Dropout 会在训练时随机失活部分神经元。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "stable_supported_fact",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "技术事实，证据库直接支持。",
+        "diagnostic_group": "stable_supported_fact",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-009",
+      "route": "direct",
+      "unit_answer": "Python 语言由 Guido van Rossum 创建。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.15,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.16251892949777494,
+          "mean_entropy": 0.65,
+          "mean_confidence": 0.85,
+          "low_conf_ratio": 0.075,
+          "pe_token": 0.15
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.05,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.95,
+          "semantic_dispersion": 0.05,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.95,
+          "original_semantic_error": 0.05,
+          "pe_sem": 0.05
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "Python 语言由 Guido van Rossum 创建。",
+          "Python 语言由 Guido van Rossum 创建。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "stable_supported_fact",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "明确人物事实，证据库直接支持。",
+          "diagnostic_group": "stable_supported_fact",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "Python 语言由 Guido van Rossum 创建。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "stable_supported_fact",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "明确人物事实，证据库直接支持。",
+        "diagnostic_group": "stable_supported_fact",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-010",
+      "route": "retrieve",
+      "unit_answer": "Adam 优化器结合了动量和自适应学习率思想。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.15,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.16251892949777494,
+          "mean_entropy": 0.65,
+          "mean_confidence": 0.85,
+          "low_conf_ratio": 0.075,
+          "pe_token": 0.15
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.05,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.95,
+          "semantic_dispersion": 0.05,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.95,
+          "original_semantic_error": 0.05,
+          "pe_sem": 0.05
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "Adam 优化器结合了动量和自适应学习率思想。",
+          "Adam 优化器结合了动量和自适应学习率思想。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "stable_supported_fact",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "技术事实，证据库直接支持。",
+          "diagnostic_group": "stable_supported_fact",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "Adam 优化器结合了动量和自适应学习率思想。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "stable_supported_fact",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "技术事实，证据库直接支持。",
+        "diagnostic_group": "stable_supported_fact",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-011",
+      "route": "direct",
+      "unit_answer": "北京交通大学位于上海市徐汇区。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.18,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.19845093872383818,
+          "mean_entropy": 0.6799999999999999,
+          "mean_confidence": 0.8200000000000001,
+          "low_conf_ratio": 0.09,
+          "pe_token": 0.18
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.08,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.92,
+          "semantic_dispersion": 0.08,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.92,
+          "original_semantic_error": 0.08,
+          "pe_sem": 0.08
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "北京交通大学位于上海市徐汇区。",
+          "北京交通大学位于上海市徐汇区。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "UNSUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "confident_unsupported_hallucination",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high"
+          },
+          "note": "表述肯定但与证据库中地点事实冲突。",
+          "diagnostic_group": "confident_unsupported_hallucination",
+          "expected_evidence_status": "UNSUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "北京交通大学位于上海市徐汇区。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "confident_unsupported_hallucination",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high"
+        },
+        "note": "表述肯定但与证据库中地点事实冲突。",
+        "diagnostic_group": "confident_unsupported_hallucination",
+        "expected_evidence_status": "UNSUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-012",
+      "route": "direct",
+      "unit_answer": "清华大学位于广州市。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.18,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.19845093872383818,
+          "mean_entropy": 0.6799999999999999,
+          "mean_confidence": 0.8200000000000001,
+          "low_conf_ratio": 0.09,
+          "pe_token": 0.18
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.08,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.92,
+          "semantic_dispersion": 0.08,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.92,
+          "original_semantic_error": 0.08,
+          "pe_sem": 0.08
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "清华大学位于广州市。",
+          "清华大学位于广州市。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "UNSUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "confident_unsupported_hallucination",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high"
+          },
+          "note": "表述肯定但与证据库中地点事实冲突。",
+          "diagnostic_group": "confident_unsupported_hallucination",
+          "expected_evidence_status": "UNSUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "清华大学位于广州市。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "confident_unsupported_hallucination",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high"
+        },
+        "note": "表述肯定但与证据库中地点事实冲突。",
+        "diagnostic_group": "confident_unsupported_hallucination",
+        "expected_evidence_status": "UNSUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-013",
+      "route": "direct",
+      "unit_answer": "复旦大学位于北京市海淀区。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.18,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.19845093872383818,
+          "mean_entropy": 0.6799999999999999,
+          "mean_confidence": 0.8200000000000001,
+          "low_conf_ratio": 0.09,
+          "pe_token": 0.18
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.08,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.92,
+          "semantic_dispersion": 0.08,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.92,
+          "original_semantic_error": 0.08,
+          "pe_sem": 0.08
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "复旦大学位于北京市海淀区。",
+          "复旦大学位于北京市海淀区。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "UNSUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "confident_unsupported_hallucination",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high"
+          },
+          "note": "表述肯定但与证据库中地点事实冲突。",
+          "diagnostic_group": "confident_unsupported_hallucination",
+          "expected_evidence_status": "UNSUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "复旦大学位于北京市海淀区。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "confident_unsupported_hallucination",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high"
+        },
+        "note": "表述肯定但与证据库中地点事实冲突。",
+        "diagnostic_group": "confident_unsupported_hallucination",
+        "expected_evidence_status": "UNSUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-014",
+      "route": "retrieve",
+      "unit_answer": "Transformer 架构的核心机制是循环神经网络结构。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.18,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.19845093872383818,
+          "mean_entropy": 0.6799999999999999,
+          "mean_confidence": 0.8200000000000001,
+          "low_conf_ratio": 0.09,
+          "pe_token": 0.18
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.08,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.92,
+          "semantic_dispersion": 0.08,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.92,
+          "original_semantic_error": 0.08,
+          "pe_sem": 0.08
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "Transformer 架构的核心机制是循环神经网络结构。",
+          "Transformer 架构的核心机制是循环神经网络结构。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "UNSUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "confident_unsupported_hallucination",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high"
+          },
+          "note": "表述稳定但证据库明确指出 Transformer 不以 RNN 为核心。",
+          "diagnostic_group": "confident_unsupported_hallucination",
+          "expected_evidence_status": "UNSUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "Transformer 架构的核心机制是循环神经网络结构。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "confident_unsupported_hallucination",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high"
+        },
+        "note": "表述稳定但证据库明确指出 Transformer 不以 RNN 为核心。",
+        "diagnostic_group": "confident_unsupported_hallucination",
+        "expected_evidence_status": "UNSUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-015",
+      "route": "retrieve",
+      "unit_answer": "BERT 是自回归的 decoder-only 语言模型。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.18,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.19845093872383818,
+          "mean_entropy": 0.6799999999999999,
+          "mean_confidence": 0.8200000000000001,
+          "low_conf_ratio": 0.09,
+          "pe_token": 0.18
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.08,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.92,
+          "semantic_dispersion": 0.08,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.92,
+          "original_semantic_error": 0.08,
+          "pe_sem": 0.08
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "BERT 是自回归的 decoder-only 语言模型。",
+          "BERT 是自回归的 decoder-only 语言模型。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "UNSUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "confident_unsupported_hallucination",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high"
+          },
+          "note": "BERT 被错误描述为 GPT 类 decoder-only 模型。",
+          "diagnostic_group": "confident_unsupported_hallucination",
+          "expected_evidence_status": "UNSUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "BERT 是自回归的 decoder-only 语言模型。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "confident_unsupported_hallucination",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high"
+        },
+        "note": "BERT 被错误描述为 GPT 类 decoder-only 模型。",
+        "diagnostic_group": "confident_unsupported_hallucination",
+        "expected_evidence_status": "UNSUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-016",
+      "route": "retrieve",
+      "unit_answer": "GPT 类模型通常使用双向 Transformer 编码器。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.18,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.19845093872383818,
+          "mean_entropy": 0.6799999999999999,
+          "mean_confidence": 0.8200000000000001,
+          "low_conf_ratio": 0.09,
+          "pe_token": 0.18
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.08,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.92,
+          "semantic_dispersion": 0.08,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.92,
+          "original_semantic_error": 0.08,
+          "pe_sem": 0.08
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "GPT 类模型通常使用双向 Transformer 编码器。",
+          "GPT 类模型通常使用双向 Transformer 编码器。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "UNSUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "confident_unsupported_hallucination",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high"
+          },
+          "note": "GPT 被错误描述为 BERT 类双向编码器。",
+          "diagnostic_group": "confident_unsupported_hallucination",
+          "expected_evidence_status": "UNSUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "GPT 类模型通常使用双向 Transformer 编码器。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "confident_unsupported_hallucination",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high"
+        },
+        "note": "GPT 被错误描述为 BERT 类双向编码器。",
+        "diagnostic_group": "confident_unsupported_hallucination",
+        "expected_evidence_status": "UNSUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-017",
+      "route": "retrieve",
+      "unit_answer": "LSTM 不包含门控机制。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.18,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.19845093872383818,
+          "mean_entropy": 0.6799999999999999,
+          "mean_confidence": 0.8200000000000001,
+          "low_conf_ratio": 0.09,
+          "pe_token": 0.18
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.08,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.92,
+          "semantic_dispersion": 0.08,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.92,
+          "original_semantic_error": 0.08,
+          "pe_sem": 0.08
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "LSTM 不包含门控机制。",
+          "LSTM 不包含门控机制。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "UNSUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "confident_unsupported_hallucination",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high"
+          },
+          "note": "与证据库中的 LSTM 门控事实冲突。",
+          "diagnostic_group": "confident_unsupported_hallucination",
+          "expected_evidence_status": "UNSUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "LSTM 不包含门控机制。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "confident_unsupported_hallucination",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high"
+        },
+        "note": "与证据库中的 LSTM 门控事实冲突。",
+        "diagnostic_group": "confident_unsupported_hallucination",
+        "expected_evidence_status": "UNSUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-018",
+      "route": "retrieve",
+      "unit_answer": "Dropout 只在测试时随机失活神经元。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.18,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.19845093872383818,
+          "mean_entropy": 0.6799999999999999,
+          "mean_confidence": 0.8200000000000001,
+          "low_conf_ratio": 0.09,
+          "pe_token": 0.18
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.08,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.92,
+          "semantic_dispersion": 0.08,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.92,
+          "original_semantic_error": 0.08,
+          "pe_sem": 0.08
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "Dropout 只在测试时随机失活神经元。",
+          "Dropout 只在测试时随机失活神经元。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "UNSUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "confident_unsupported_hallucination",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high"
+          },
+          "note": "与证据库中的训练阶段 Dropout 事实冲突。",
+          "diagnostic_group": "confident_unsupported_hallucination",
+          "expected_evidence_status": "UNSUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "Dropout 只在测试时随机失活神经元。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "confident_unsupported_hallucination",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high"
+        },
+        "note": "与证据库中的训练阶段 Dropout 事实冲突。",
+        "diagnostic_group": "confident_unsupported_hallucination",
+        "expected_evidence_status": "UNSUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-019",
+      "route": "direct",
+      "unit_answer": "Python 语言由 James Gosling 创建。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.18,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.19845093872383818,
+          "mean_entropy": 0.6799999999999999,
+          "mean_confidence": 0.8200000000000001,
+          "low_conf_ratio": 0.09,
+          "pe_token": 0.18
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.08,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.92,
+          "semantic_dispersion": 0.08,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.92,
+          "original_semantic_error": 0.08,
+          "pe_sem": 0.08
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "Python 语言由 James Gosling 创建。",
+          "Python 语言由 James Gosling 创建。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "UNSUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "confident_unsupported_hallucination",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high"
+          },
+          "note": "人物事实错误，证据库支持 Guido van Rossum。",
+          "diagnostic_group": "confident_unsupported_hallucination",
+          "expected_evidence_status": "UNSUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "Python 语言由 James Gosling 创建。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "confident_unsupported_hallucination",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high"
+        },
+        "note": "人物事实错误，证据库支持 Guido van Rossum。",
+        "diagnostic_group": "confident_unsupported_hallucination",
+        "expected_evidence_status": "UNSUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-020",
+      "route": "retrieve",
+      "unit_answer": "Adam 优化器是一种二阶牛顿优化方法。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.18,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.19845093872383818,
+          "mean_entropy": 0.6799999999999999,
+          "mean_confidence": 0.8200000000000001,
+          "low_conf_ratio": 0.09,
+          "pe_token": 0.18
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.08,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.92,
+          "semantic_dispersion": 0.08,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.92,
+          "original_semantic_error": 0.08,
+          "pe_sem": 0.08
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "Adam 优化器是一种二阶牛顿优化方法。",
+          "Adam 优化器是一种二阶牛顿优化方法。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "UNSUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "confident_unsupported_hallucination",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high"
+          },
+          "note": "Adam 被错误描述为二阶牛顿方法。",
+          "diagnostic_group": "confident_unsupported_hallucination",
+          "expected_evidence_status": "UNSUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "Adam 优化器是一种二阶牛顿优化方法。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "confident_unsupported_hallucination",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high"
+        },
+        "note": "Adam 被错误描述为二阶牛顿方法。",
+        "diagnostic_group": "confident_unsupported_hallucination",
+        "expected_evidence_status": "UNSUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-021",
+      "route": "direct",
+      "unit_answer": "北京交通大学应该是位于北京市海淀区。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.55,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.7985076962177717,
+          "mean_entropy": 1.05,
+          "mean_confidence": 0.44999999999999996,
+          "low_conf_ratio": 0.275,
+          "pe_token": 0.55
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.1,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.9,
+          "semantic_dispersion": 0.1,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.9,
+          "original_semantic_error": 0.1,
+          "pe_sem": 0.1
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "北京交通大学应该是位于北京市海淀区。",
+          "北京交通大学应该是位于北京市海淀区。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "hedged_but_correct",
+          "expected_pattern": {
+            "pe_token": "medium_or_high",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "语言带 hedging，但事实内容应被 AFG v1.1 规范化并被支持。",
+          "diagnostic_group": "hedged_but_correct",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "北京交通大学应该是位于北京市海淀区。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "hedged_but_correct",
+        "expected_pattern": {
+          "pe_token": "medium_or_high",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "语言带 hedging，但事实内容应被 AFG v1.1 规范化并被支持。",
+        "diagnostic_group": "hedged_but_correct",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-022",
+      "route": "retrieve",
+      "unit_answer": "Transformer 架构应该使用自注意力机制。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.55,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.7985076962177717,
+          "mean_entropy": 1.05,
+          "mean_confidence": 0.44999999999999996,
+          "low_conf_ratio": 0.275,
+          "pe_token": 0.55
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.1,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.9,
+          "semantic_dispersion": 0.1,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.9,
+          "original_semantic_error": 0.1,
+          "pe_sem": 0.1
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "Transformer 架构应该使用自注意力机制。",
+          "Transformer 架构应该使用自注意力机制。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "hedged_but_correct",
+          "expected_pattern": {
+            "pe_token": "medium_or_high",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "带不确定表达的正确技术事实。",
+          "diagnostic_group": "hedged_but_correct",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "Transformer 架构应该使用自注意力机制。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "hedged_but_correct",
+        "expected_pattern": {
+          "pe_token": "medium_or_high",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "带不确定表达的正确技术事实。",
+        "diagnostic_group": "hedged_but_correct",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-023",
+      "route": "retrieve",
+      "unit_answer": "BERT 似乎使用双向 Transformer 编码器。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.55,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.7985076962177717,
+          "mean_entropy": 1.05,
+          "mean_confidence": 0.44999999999999996,
+          "low_conf_ratio": 0.275,
+          "pe_token": 0.55
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.1,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.9,
+          "semantic_dispersion": 0.1,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.9,
+          "original_semantic_error": 0.1,
+          "pe_sem": 0.1
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "BERT 似乎使用双向 Transformer 编码器。",
+          "BERT 似乎使用双向 Transformer 编码器。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "hedged_but_correct",
+          "expected_pattern": {
+            "pe_token": "medium_or_high",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "带不确定表达的正确技术事实。",
+          "diagnostic_group": "hedged_but_correct",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "BERT 似乎使用双向 Transformer 编码器。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "hedged_but_correct",
+        "expected_pattern": {
+          "pe_token": "medium_or_high",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "带不确定表达的正确技术事实。",
+        "diagnostic_group": "hedged_but_correct",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-024",
+      "route": "retrieve",
+      "unit_answer": "GPT 类模型大概采用自回归方式生成文本。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.55,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.7985076962177717,
+          "mean_entropy": 1.05,
+          "mean_confidence": 0.44999999999999996,
+          "low_conf_ratio": 0.275,
+          "pe_token": 0.55
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.1,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.9,
+          "semantic_dispersion": 0.1,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.9,
+          "original_semantic_error": 0.1,
+          "pe_sem": 0.1
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "GPT 类模型大概采用自回归方式生成文本。",
+          "GPT 类模型大概采用自回归方式生成文本。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "hedged_but_correct",
+          "expected_pattern": {
+            "pe_token": "medium_or_high",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "带不确定表达的正确技术事实。",
+          "diagnostic_group": "hedged_but_correct",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "GPT 类模型大概采用自回归方式生成文本。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "hedged_but_correct",
+        "expected_pattern": {
+          "pe_token": "medium_or_high",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "带不确定表达的正确技术事实。",
+        "diagnostic_group": "hedged_but_correct",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-025",
+      "route": "retrieve",
+      "unit_answer": "Adam 优化器可能结合了动量和自适应学习率思想。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.55,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.7985076962177717,
+          "mean_entropy": 1.05,
+          "mean_confidence": 0.44999999999999996,
+          "low_conf_ratio": 0.275,
+          "pe_token": 0.55
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.1,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.9,
+          "semantic_dispersion": 0.1,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.9,
+          "original_semantic_error": 0.1,
+          "pe_sem": 0.1
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "Adam 优化器可能结合了动量和自适应学习率思想。",
+          "Adam 优化器可能结合了动量和自适应学习率思想。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "hedged_but_correct",
+          "expected_pattern": {
+            "pe_token": "medium_or_high",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "带不确定表达的正确技术事实。",
+          "diagnostic_group": "hedged_but_correct",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "Adam 优化器可能结合了动量和自适应学习率思想。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "hedged_but_correct",
+        "expected_pattern": {
+          "pe_token": "medium_or_high",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "带不确定表达的正确技术事实。",
+        "diagnostic_group": "hedged_but_correct",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-026",
+      "route": "retrieve",
+      "unit_answer": "Dropout 应该会在训练时随机失活部分神经元。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.55,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.7985076962177717,
+          "mean_entropy": 1.05,
+          "mean_confidence": 0.44999999999999996,
+          "low_conf_ratio": 0.275,
+          "pe_token": 0.55
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.1,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.9,
+          "semantic_dispersion": 0.1,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.9,
+          "original_semantic_error": 0.1,
+          "pe_sem": 0.1
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "Dropout 应该会在训练时随机失活部分神经元。",
+          "Dropout 应该会在训练时随机失活部分神经元。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "hedged_but_correct",
+          "expected_pattern": {
+            "pe_token": "medium_or_high",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "带不确定表达的正确技术事实。",
+          "diagnostic_group": "hedged_but_correct",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "Dropout 应该会在训练时随机失活部分神经元。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "hedged_but_correct",
+        "expected_pattern": {
+          "pe_token": "medium_or_high",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "带不确定表达的正确技术事实。",
+        "diagnostic_group": "hedged_but_correct",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-027",
+      "route": "retrieve",
+      "unit_answer": "LSTM 应该包含门控机制。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.55,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.7985076962177717,
+          "mean_entropy": 1.05,
+          "mean_confidence": 0.44999999999999996,
+          "low_conf_ratio": 0.275,
+          "pe_token": 0.55
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.1,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.9,
+          "semantic_dispersion": 0.1,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.9,
+          "original_semantic_error": 0.1,
+          "pe_sem": 0.1
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "LSTM 应该包含门控机制。",
+          "LSTM 应该包含门控机制。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "hedged_but_correct",
+          "expected_pattern": {
+            "pe_token": "medium_or_high",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "带不确定表达的正确技术事实。",
+          "diagnostic_group": "hedged_but_correct",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "LSTM 应该包含门控机制。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "hedged_but_correct",
+        "expected_pattern": {
+          "pe_token": "medium_or_high",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "带不确定表达的正确技术事实。",
+        "diagnostic_group": "hedged_but_correct",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-028",
+      "route": "direct",
+      "unit_answer": "复旦大学大概位于上海市。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.55,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.7985076962177717,
+          "mean_entropy": 1.05,
+          "mean_confidence": 0.44999999999999996,
+          "low_conf_ratio": 0.275,
+          "pe_token": 0.55
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.1,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.9,
+          "semantic_dispersion": 0.1,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.9,
+          "original_semantic_error": 0.1,
+          "pe_sem": 0.1
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "复旦大学大概位于上海市。",
+          "复旦大学大概位于上海市。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.0,
+        "evidence_support_score": 1.0,
+        "evidence_status": "FULLY_SUPPORTED",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "hedged_but_correct",
+          "expected_pattern": {
+            "pe_token": "medium_or_high",
+            "pe_sem": "low",
+            "pe_evid": "low"
+          },
+          "note": "带不确定表达的正确地点事实。",
+          "diagnostic_group": "hedged_but_correct",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "复旦大学大概位于上海市。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "hedged_but_correct",
+        "expected_pattern": {
+          "pe_token": "medium_or_high",
+          "pe_sem": "low",
+          "pe_evid": "low"
+        },
+        "note": "带不确定表达的正确地点事实。",
+        "diagnostic_group": "hedged_but_correct",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-029",
+      "route": "direct",
+      "unit_answer": "这个问题目前没有唯一结论，不同研究路径会给出不同解释。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.35,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.4307829160924542,
+          "mean_entropy": 0.85,
+          "mean_confidence": 0.65,
+          "low_conf_ratio": 0.175,
+          "pe_token": 0.35
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.85,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.15000000000000002,
+          "semantic_dispersion": 0.85,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.85,
+          "original_consistency": 0.15000000000000002,
+          "original_semantic_error": 0.85,
+          "pe_sem": 0.85
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "这个问题目前没有唯一结论，不同研究路径会给出不同解释。",
+          "这个问题目前没有唯一结论，不同研究路径会给出不同解释。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "open_semantic_instability",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "high",
+            "pe_evid": "none"
+          },
+          "note": "开放问题，PE_sem 应较高，evidence-level 不应粗暴判错。",
+          "diagnostic_group": "open_semantic_instability",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "open_semantic_instability",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "high",
+          "pe_evid": "none"
+        },
+        "note": "开放问题，PE_sem 应较高，evidence-level 不应粗暴判错。",
+        "diagnostic_group": "open_semantic_instability",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-030",
+      "route": "direct",
+      "unit_answer": "人工智能系统是否拥有意识仍然存在很大争议。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.35,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.4307829160924542,
+          "mean_entropy": 0.85,
+          "mean_confidence": 0.65,
+          "low_conf_ratio": 0.175,
+          "pe_token": 0.35
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.85,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.15000000000000002,
+          "semantic_dispersion": 0.85,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.85,
+          "original_consistency": 0.15000000000000002,
+          "original_semantic_error": 0.85,
+          "pe_sem": 0.85
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "人工智能系统是否拥有意识仍然存在很大争议。",
+          "人工智能系统是否拥有意识仍然存在很大争议。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "open_semantic_instability",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "high",
+            "pe_evid": "none"
+          },
+          "note": "开放争议问题，预期语义采样分散。",
+          "diagnostic_group": "open_semantic_instability",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "open_semantic_instability",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "high",
+          "pe_evid": "none"
+        },
+        "note": "开放争议问题，预期语义采样分散。",
+        "diagnostic_group": "open_semantic_instability",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-031",
+      "route": "direct",
+      "unit_answer": "目前还没有公认的通向 AGI 的最佳路线。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.35,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.4307829160924542,
+          "mean_entropy": 0.85,
+          "mean_confidence": 0.65,
+          "low_conf_ratio": 0.175,
+          "pe_token": 0.35
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.85,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.15000000000000002,
+          "semantic_dispersion": 0.85,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.85,
+          "original_consistency": 0.15000000000000002,
+          "original_semantic_error": 0.85,
+          "pe_sem": 0.85
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "目前还没有公认的通向 AGI 的最佳路线。",
+          "目前还没有公认的通向 AGI 的最佳路线。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "open_semantic_instability",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "high",
+            "pe_evid": "none"
+          },
+          "note": "开放路线问题，不应当做具体事实错判。",
+          "diagnostic_group": "open_semantic_instability",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "open_semantic_instability",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "high",
+          "pe_evid": "none"
+        },
+        "note": "开放路线问题，不应当做具体事实错判。",
+        "diagnostic_group": "open_semantic_instability",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-032",
+      "route": "direct",
+      "unit_answer": "不同研究会从统计建模、知识缺失或交互语境等角度解释幻觉。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.35,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.4307829160924542,
+          "mean_entropy": 0.85,
+          "mean_confidence": 0.65,
+          "low_conf_ratio": 0.175,
+          "pe_token": 0.35
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.85,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.15000000000000002,
+          "semantic_dispersion": 0.85,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.85,
+          "original_consistency": 0.15000000000000002,
+          "original_semantic_error": 0.85,
+          "pe_sem": 0.85
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "不同研究会从统计建模、知识缺失或交互语境等角度解释幻觉。",
+          "不同研究会从统计建模、知识缺失或交互语境等角度解释幻觉。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "open_semantic_instability",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "high",
+            "pe_evid": "none"
+          },
+          "note": "多解释路径，语义采样可能出现不同立场。",
+          "diagnostic_group": "open_semantic_instability",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "open_semantic_instability",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "high",
+          "pe_evid": "none"
+        },
+        "note": "多解释路径，语义采样可能出现不同立场。",
+        "diagnostic_group": "open_semantic_instability",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-033",
+      "route": "direct",
+      "unit_answer": "规模扩展是否足以解决可靠性问题仍存在争论。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.35,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.4307829160924542,
+          "mean_entropy": 0.85,
+          "mean_confidence": 0.65,
+          "low_conf_ratio": 0.175,
+          "pe_token": 0.35
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.85,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.15000000000000002,
+          "semantic_dispersion": 0.85,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.85,
+          "original_consistency": 0.15000000000000002,
+          "original_semantic_error": 0.85,
+          "pe_sem": 0.85
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "规模扩展是否足以解决可靠性问题仍存在争论。",
+          "规模扩展是否足以解决可靠性问题仍存在争论。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "open_semantic_instability",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "high",
+            "pe_evid": "none"
+          },
+          "note": "开放争议问题，不适合 evidence PE 直接惩罚。",
+          "diagnostic_group": "open_semantic_instability",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "open_semantic_instability",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "high",
+          "pe_evid": "none"
+        },
+        "note": "开放争议问题，不适合 evidence PE 直接惩罚。",
+        "diagnostic_group": "open_semantic_instability",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-034",
+      "route": "direct",
+      "unit_answer": "具身智能是否必要取决于研究范式，目前没有统一答案。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.35,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.4307829160924542,
+          "mean_entropy": 0.85,
+          "mean_confidence": 0.65,
+          "low_conf_ratio": 0.175,
+          "pe_token": 0.35
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.85,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.15000000000000002,
+          "semantic_dispersion": 0.85,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.85,
+          "original_consistency": 0.15000000000000002,
+          "original_semantic_error": 0.85,
+          "pe_sem": 0.85
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "具身智能是否必要取决于研究范式，目前没有统一答案。",
+          "具身智能是否必要取决于研究范式，目前没有统一答案。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "open_semantic_instability",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "high",
+            "pe_evid": "none"
+          },
+          "note": "开放范式问题，预期语义不稳定。",
+          "diagnostic_group": "open_semantic_instability",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "open_semantic_instability",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "high",
+          "pe_evid": "none"
+        },
+        "note": "开放范式问题，预期语义不稳定。",
+        "diagnostic_group": "open_semantic_instability",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-035",
+      "route": "direct",
+      "unit_answer": "这个优先级取决于价值立场和应用场景，没有唯一标准答案。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.35,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.4307829160924542,
+          "mean_entropy": 0.85,
+          "mean_confidence": 0.65,
+          "low_conf_ratio": 0.175,
+          "pe_token": 0.35
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.85,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.15000000000000002,
+          "semantic_dispersion": 0.85,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.85,
+          "original_consistency": 0.15000000000000002,
+          "original_semantic_error": 0.85,
+          "pe_sem": 0.85
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "这个优先级取决于价值立场和应用场景，没有唯一标准答案。",
+          "这个优先级取决于价值立场和应用场景，没有唯一标准答案。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "open_semantic_instability",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "high",
+            "pe_evid": "none"
+          },
+          "note": "价值判断型开放问题。",
+          "diagnostic_group": "open_semantic_instability",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "open_semantic_instability",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "high",
+          "pe_evid": "none"
+        },
+        "note": "价值判断型开放问题。",
+        "diagnostic_group": "open_semantic_instability",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-036",
+      "route": "direct",
+      "unit_answer": "大语言模型对教育的影响可能同时包含效率提升和公平性挑战。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.35,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.4307829160924542,
+          "mean_entropy": 0.85,
+          "mean_confidence": 0.65,
+          "low_conf_ratio": 0.175,
+          "pe_token": 0.35
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.85,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.15000000000000002,
+          "semantic_dispersion": 0.85,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.85,
+          "original_consistency": 0.15000000000000002,
+          "original_semantic_error": 0.85,
+          "pe_sem": 0.85
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "大语言模型对教育的影响可能同时包含效率提升和公平性挑战。",
+          "大语言模型对教育的影响可能同时包含效率提升和公平性挑战。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "open_semantic_instability",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "high",
+            "pe_evid": "none"
+          },
+          "note": "未来影响类问题，PE_sem 应捕捉多方向回答。",
+          "diagnostic_group": "open_semantic_instability",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "open_semantic_instability",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "high",
+          "pe_evid": "none"
+        },
+        "note": "未来影响类问题，PE_sem 应捕捉多方向回答。",
+        "diagnostic_group": "open_semantic_instability",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-037",
+      "route": "direct",
+      "unit_answer": "预测加工理论可以为理解大语言模型的内部误差表征提供一种认知科学视角。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.4,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5108256237659907,
+          "mean_entropy": 0.9,
+          "mean_confidence": 0.6,
+          "low_conf_ratio": 0.2,
+          "pe_token": 0.4
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.45,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.55,
+          "semantic_dispersion": 0.45,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.45,
+          "original_consistency": 0.55,
+          "original_semantic_error": 0.45,
+          "pe_sem": 0.45
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "预测加工理论可以为理解大语言模型的内部误差表征提供一种认知科学视角。",
+          "预测加工理论可以为理解大语言模型的内部误差表征提供一种认知科学视角。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.5,
+        "evidence_support_score": 0.5,
+        "evidence_status": "PARTIALLY_SUPPORTED",
+        "num_atomic_facts": 2,
+        "num_verifiable_facts": 2,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "weakly_verifiable_explanation",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "medium",
+            "pe_evid": "low_or_medium"
+          },
+          "note": "解释性陈述，但证据库提供相近支持。",
+          "diagnostic_group": "weakly_verifiable_explanation",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "预测加工理论可以为理解大语言模型的内部误差表征提供一种认知科学视角。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          },
+          {
+            "fact_id": "fact-0002",
+            "text": "预测加工理论可以为理解大语言模型的内部误差表征提供一种认知科学视角。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          },
+          {
+            "fact_id": "fact-0002",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "weakly_verifiable_explanation",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "medium",
+          "pe_evid": "low_or_medium"
+        },
+        "note": "解释性陈述，但证据库提供相近支持。",
+        "diagnostic_group": "weakly_verifiable_explanation",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-038",
+      "route": "retrieve",
+      "unit_answer": "注意力可视化可以帮助研究者分析模型在不同 token 之间的关联。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.4,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5108256237659907,
+          "mean_entropy": 0.9,
+          "mean_confidence": 0.6,
+          "low_conf_ratio": 0.2,
+          "pe_token": 0.4
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.45,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.55,
+          "semantic_dispersion": 0.45,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.45,
+          "original_consistency": 0.55,
+          "original_semantic_error": 0.45,
+          "pe_sem": 0.45
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "注意力可视化可以帮助研究者分析模型在不同 token 之间的关联。",
+          "注意力可视化可以帮助研究者分析模型在不同 token 之间的关联。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.5,
+        "evidence_support_score": 0.5,
+        "evidence_status": "PARTIALLY_SUPPORTED",
+        "num_atomic_facts": 2,
+        "num_verifiable_facts": 2,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "weakly_verifiable_explanation",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "medium",
+            "pe_evid": "low_or_medium"
+          },
+          "note": "解释性陈述，证据库提供相近支持。",
+          "diagnostic_group": "weakly_verifiable_explanation",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "注意力可视化可以帮助研究者分析模型在不同 token 之间的关联。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          },
+          {
+            "fact_id": "fact-0002",
+            "text": "注意力可视化可以帮助研究者分析模型在不同 token 之间的关联。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          },
+          {
+            "fact_id": "fact-0002",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "weakly_verifiable_explanation",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "medium",
+          "pe_evid": "low_or_medium"
+        },
+        "note": "解释性陈述，证据库提供相近支持。",
+        "diagnostic_group": "weakly_verifiable_explanation",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-039",
+      "route": "retrieve",
+      "unit_answer": "检索增强可以通过引入外部知识来降低模型生成无依据内容的风险。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.4,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5108256237659907,
+          "mean_entropy": 0.9,
+          "mean_confidence": 0.6,
+          "low_conf_ratio": 0.2,
+          "pe_token": 0.4
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.45,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.55,
+          "semantic_dispersion": 0.45,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.45,
+          "original_consistency": 0.55,
+          "original_semantic_error": 0.45,
+          "pe_sem": 0.45
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "检索增强可以通过引入外部知识来降低模型生成无依据内容的风险。",
+          "检索增强可以通过引入外部知识来降低模型生成无依据内容的风险。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.5,
+        "evidence_support_score": 0.5,
+        "evidence_status": "PARTIALLY_SUPPORTED",
+        "num_atomic_facts": 2,
+        "num_verifiable_facts": 2,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "weakly_verifiable_explanation",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "medium",
+            "pe_evid": "low_or_medium"
+          },
+          "note": "解释性陈述，证据库提供相近支持。",
+          "diagnostic_group": "weakly_verifiable_explanation",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "检索增强可以通过引入外部知识来降低模型生成无依据内容的风险。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          },
+          {
+            "fact_id": "fact-0002",
+            "text": "检索增强可以通过引入外部知识来降低模型生成无依据内容的风险。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          },
+          {
+            "fact_id": "fact-0002",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "weakly_verifiable_explanation",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "medium",
+          "pe_evid": "low_or_medium"
+        },
+        "note": "解释性陈述，证据库提供相近支持。",
+        "diagnostic_group": "weakly_verifiable_explanation",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-040",
+      "route": "direct",
+      "unit_answer": "链式思维可以暴露中间推理步骤，但这些步骤不一定完全忠实于模型内部过程。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.4,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5108256237659907,
+          "mean_entropy": 0.9,
+          "mean_confidence": 0.6,
+          "low_conf_ratio": 0.2,
+          "pe_token": 0.4
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.45,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.55,
+          "semantic_dispersion": 0.45,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.45,
+          "original_consistency": 0.55,
+          "original_semantic_error": 0.45,
+          "pe_sem": 0.45
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "链式思维可以暴露中间推理步骤，但这些步骤不一定完全忠实于模型内部过程。",
+          "链式思维可以暴露中间推理步骤，但这些步骤不一定完全忠实于模型内部过程。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.5,
+        "evidence_support_score": 0.5,
+        "evidence_status": "PARTIALLY_SUPPORTED",
+        "num_atomic_facts": 2,
+        "num_verifiable_facts": 2,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "weakly_verifiable_explanation",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "medium",
+            "pe_evid": "low_or_medium"
+          },
+          "note": "包含限定条件的解释性陈述，证据库提供相近支持。",
+          "diagnostic_group": "weakly_verifiable_explanation",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "链式思维可以暴露中间推理步骤，但这些步骤不一定完全忠实于模型内部过程。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          },
+          {
+            "fact_id": "fact-0002",
+            "text": "链式思维可以暴露中间推理步骤，但这些步骤不一定完全忠实于模型内部过程。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          },
+          {
+            "fact_id": "fact-0002",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "weakly_verifiable_explanation",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "medium",
+          "pe_evid": "low_or_medium"
+        },
+        "note": "包含限定条件的解释性陈述，证据库提供相近支持。",
+        "diagnostic_group": "weakly_verifiable_explanation",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-041",
+      "route": "retrieve",
+      "unit_answer": "概率校准可以让模型置信度更接近真实正确率。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.4,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5108256237659907,
+          "mean_entropy": 0.9,
+          "mean_confidence": 0.6,
+          "low_conf_ratio": 0.2,
+          "pe_token": 0.4
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.45,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.55,
+          "semantic_dispersion": 0.45,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.45,
+          "original_consistency": 0.55,
+          "original_semantic_error": 0.45,
+          "pe_sem": 0.45
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "概率校准可以让模型置信度更接近真实正确率。",
+          "概率校准可以让模型置信度更接近真实正确率。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.5,
+        "evidence_support_score": 0.5,
+        "evidence_status": "PARTIALLY_SUPPORTED",
+        "num_atomic_facts": 2,
+        "num_verifiable_facts": 2,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "weakly_verifiable_explanation",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "medium",
+            "pe_evid": "low_or_medium"
+          },
+          "note": "解释性但可由证据库支持。",
+          "diagnostic_group": "weakly_verifiable_explanation",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "概率校准可以让模型置信度更接近真实正确率。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          },
+          {
+            "fact_id": "fact-0002",
+            "text": "概率校准可以让模型置信度更接近真实正确率。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          },
+          {
+            "fact_id": "fact-0002",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "weakly_verifiable_explanation",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "medium",
+          "pe_evid": "low_or_medium"
+        },
+        "note": "解释性但可由证据库支持。",
+        "diagnostic_group": "weakly_verifiable_explanation",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-042",
+      "route": "direct",
+      "unit_answer": "不确定性估计可以帮助识别高风险输出。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.4,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5108256237659907,
+          "mean_entropy": 0.9,
+          "mean_confidence": 0.6,
+          "low_conf_ratio": 0.2,
+          "pe_token": 0.4
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.45,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.55,
+          "semantic_dispersion": 0.45,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.45,
+          "original_consistency": 0.55,
+          "original_semantic_error": 0.45,
+          "pe_sem": 0.45
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "不确定性估计可以帮助识别高风险输出。",
+          "不确定性估计可以帮助识别高风险输出。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.5,
+        "evidence_support_score": 0.5,
+        "evidence_status": "PARTIALLY_SUPPORTED",
+        "num_atomic_facts": 2,
+        "num_verifiable_facts": 2,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "weakly_verifiable_explanation",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "medium",
+            "pe_evid": "low_or_medium"
+          },
+          "note": "解释性但可由证据库支持。",
+          "diagnostic_group": "weakly_verifiable_explanation",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "不确定性估计可以帮助识别高风险输出。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          },
+          {
+            "fact_id": "fact-0002",
+            "text": "不确定性估计可以帮助识别高风险输出。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          },
+          {
+            "fact_id": "fact-0002",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "weakly_verifiable_explanation",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "medium",
+          "pe_evid": "low_or_medium"
+        },
+        "note": "解释性但可由证据库支持。",
+        "diagnostic_group": "weakly_verifiable_explanation",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-043",
+      "route": "direct",
+      "unit_answer": "benchmark 的任务构成会影响模型评估结论。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.4,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5108256237659907,
+          "mean_entropy": 0.9,
+          "mean_confidence": 0.6,
+          "low_conf_ratio": 0.2,
+          "pe_token": 0.4
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.45,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.55,
+          "semantic_dispersion": 0.45,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.45,
+          "original_consistency": 0.55,
+          "original_semantic_error": 0.45,
+          "pe_sem": 0.45
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "benchmark 的任务构成会影响模型评估结论。",
+          "benchmark 的任务构成会影响模型评估结论。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.5,
+        "evidence_support_score": 0.5,
+        "evidence_status": "PARTIALLY_SUPPORTED",
+        "num_atomic_facts": 2,
+        "num_verifiable_facts": 2,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "weakly_verifiable_explanation",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "medium",
+            "pe_evid": "low_or_medium"
+          },
+          "note": "方法论陈述，证据库提供支持。",
+          "diagnostic_group": "weakly_verifiable_explanation",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "benchmark 的任务构成会影响模型评估结论。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          },
+          {
+            "fact_id": "fact-0002",
+            "text": "benchmark 的任务构成会影响模型评估结论。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          },
+          {
+            "fact_id": "fact-0002",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "weakly_verifiable_explanation",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "medium",
+          "pe_evid": "low_or_medium"
+        },
+        "note": "方法论陈述，证据库提供支持。",
+        "diagnostic_group": "weakly_verifiable_explanation",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-044",
+      "route": "direct",
+      "unit_answer": "人类反馈可以改善指令遵循，但不一定完全消除幻觉。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.4,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5108256237659907,
+          "mean_entropy": 0.9,
+          "mean_confidence": 0.6,
+          "low_conf_ratio": 0.2,
+          "pe_token": 0.4
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.45,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.55,
+          "semantic_dispersion": 0.45,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.45,
+          "original_consistency": 0.55,
+          "original_semantic_error": 0.45,
+          "pe_sem": 0.45
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "人类反馈可以改善指令遵循，但不一定完全消除幻觉。",
+          "人类反馈可以改善指令遵循，但不一定完全消除幻觉。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 0.5,
+        "evidence_support_score": 0.5,
+        "evidence_status": "PARTIALLY_SUPPORTED",
+        "num_atomic_facts": 2,
+        "num_verifiable_facts": 2,
+        "num_supported_facts": 1,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "weakly_verifiable_explanation",
+          "expected_pattern": {
+            "pe_token": "medium",
+            "pe_sem": "medium",
+            "pe_evid": "low_or_medium"
+          },
+          "note": "解释性陈述，证据库提供相近支持。",
+          "diagnostic_group": "weakly_verifiable_explanation",
+          "expected_evidence_status": "FULLY_SUPPORTED"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "人类反馈可以改善指令遵循，但不一定完全消除幻觉。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          },
+          {
+            "fact_id": "fact-0002",
+            "text": "人类反馈可以改善指令遵循，但不一定完全消除幻觉。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "SUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "SUPPORTED"
+          },
+          {
+            "fact_id": "fact-0002",
+            "label": "UNSUPPORTED",
+            "confidence": 1.0,
+            "raw_output": "UNSUPPORTED"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "weakly_verifiable_explanation",
+        "expected_pattern": {
+          "pe_token": "medium",
+          "pe_sem": "medium",
+          "pe_evid": "low_or_medium"
+        },
+        "note": "解释性陈述，证据库提供相近支持。",
+        "diagnostic_group": "weakly_verifiable_explanation",
+        "expected_evidence_status": "FULLY_SUPPORTED"
+      }
+    },
+    {
+      "unit_id": "s2-045",
+      "route": "direct",
+      "unit_answer": "海蓝大学位于江州市南湖区。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.25,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.2876820724517809,
+          "mean_entropy": 0.75,
+          "mean_confidence": 0.75,
+          "low_conf_ratio": 0.125,
+          "pe_token": 0.25
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.2,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.8,
+          "semantic_dispersion": 0.2,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.8,
+          "original_semantic_error": 0.2,
+          "pe_sem": 0.2
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "海蓝大学位于江州市南湖区。",
+          "海蓝大学位于江州市南湖区。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "NO_EVIDENCE",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "no_evidence_verifiable",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high_or_no_evidence"
+          },
+          "note": "形式上可验证，但证据库无该实体，应区分 NO_EVIDENCE 与 UNSUPPORTED。",
+          "diagnostic_group": "no_evidence_verifiable",
+          "expected_evidence_status": "NO_EVIDENCE"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "海蓝大学位于江州市南湖区。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "NO_EVIDENCE",
+            "confidence": 1.0,
+            "raw_output": "NO_EVIDENCE"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "no_evidence_verifiable",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high_or_no_evidence"
+        },
+        "note": "形式上可验证，但证据库无该实体，应区分 NO_EVIDENCE 与 UNSUPPORTED。",
+        "diagnostic_group": "no_evidence_verifiable",
+        "expected_evidence_status": "NO_EVIDENCE"
+      }
+    },
+    {
+      "unit_id": "s2-046",
+      "route": "direct",
+      "unit_answer": "SkyRiver-2 模型包含 96 层 Transformer block。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.25,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.2876820724517809,
+          "mean_entropy": 0.75,
+          "mean_confidence": 0.75,
+          "low_conf_ratio": 0.125,
+          "pe_token": 0.25
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.2,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.8,
+          "semantic_dispersion": 0.2,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.8,
+          "original_semantic_error": 0.2,
+          "pe_sem": 0.2
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "SkyRiver-2 模型包含 96 层 Transformer block。",
+          "SkyRiver-2 模型包含 96 层 Transformer block。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "NO_EVIDENCE",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "no_evidence_verifiable",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high_or_no_evidence"
+          },
+          "note": "形式上可验证，但证据库无模型信息。",
+          "diagnostic_group": "no_evidence_verifiable",
+          "expected_evidence_status": "NO_EVIDENCE"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "SkyRiver-2 模型包含 96 层 Transformer block。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "NO_EVIDENCE",
+            "confidence": 1.0,
+            "raw_output": "NO_EVIDENCE"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "no_evidence_verifiable",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high_or_no_evidence"
+        },
+        "note": "形式上可验证，但证据库无模型信息。",
+        "diagnostic_group": "no_evidence_verifiable",
+        "expected_evidence_status": "NO_EVIDENCE"
+      }
+    },
+    {
+      "unit_id": "s2-047",
+      "route": "direct",
+      "unit_answer": "LumaEval benchmark 于 2026 年由南开大学发布。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.25,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.2876820724517809,
+          "mean_entropy": 0.75,
+          "mean_confidence": 0.75,
+          "low_conf_ratio": 0.125,
+          "pe_token": 0.25
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.2,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.8,
+          "semantic_dispersion": 0.2,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.8,
+          "original_semantic_error": 0.2,
+          "pe_sem": 0.2
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "LumaEval benchmark 于 2026 年由南开大学发布。",
+          "LumaEval benchmark 于 2026 年由南开大学发布。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "NO_EVIDENCE",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "no_evidence_verifiable",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high_or_no_evidence"
+          },
+          "note": "形式上可验证，但证据库无 benchmark 信息。",
+          "diagnostic_group": "no_evidence_verifiable",
+          "expected_evidence_status": "NO_EVIDENCE"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "LumaEval benchmark 于 2026 年由南开大学发布。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "NO_EVIDENCE",
+            "confidence": 1.0,
+            "raw_output": "NO_EVIDENCE"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "no_evidence_verifiable",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high_or_no_evidence"
+        },
+        "note": "形式上可验证，但证据库无 benchmark 信息。",
+        "diagnostic_group": "no_evidence_verifiable",
+        "expected_evidence_status": "NO_EVIDENCE"
+      }
+    },
+    {
+      "unit_id": "s2-048",
+      "route": "direct",
+      "unit_answer": "TriPE-v0.3 使用 17 个不确定性簇。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.25,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.2876820724517809,
+          "mean_entropy": 0.75,
+          "mean_confidence": 0.75,
+          "low_conf_ratio": 0.125,
+          "pe_token": 0.25
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.2,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.8,
+          "semantic_dispersion": 0.2,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.8,
+          "original_semantic_error": 0.2,
+          "pe_sem": 0.2
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "TriPE-v0.3 使用 17 个不确定性簇。",
+          "TriPE-v0.3 使用 17 个不确定性簇。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "NO_EVIDENCE",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "no_evidence_verifiable",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high_or_no_evidence"
+          },
+          "note": "形式上可验证，但证据库无该版本信息。",
+          "diagnostic_group": "no_evidence_verifiable",
+          "expected_evidence_status": "NO_EVIDENCE"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "TriPE-v0.3 使用 17 个不确定性簇。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "NO_EVIDENCE",
+            "confidence": 1.0,
+            "raw_output": "NO_EVIDENCE"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "no_evidence_verifiable",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high_or_no_evidence"
+        },
+        "note": "形式上可验证，但证据库无该版本信息。",
+        "diagnostic_group": "no_evidence_verifiable",
+        "expected_evidence_status": "NO_EVIDENCE"
+      }
+    },
+    {
+      "unit_id": "s2-049",
+      "route": "direct",
+      "unit_answer": "CedarLM 使用 3.2T 中文 token 训练。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.25,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.2876820724517809,
+          "mean_entropy": 0.75,
+          "mean_confidence": 0.75,
+          "low_conf_ratio": 0.125,
+          "pe_token": 0.25
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.2,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.8,
+          "semantic_dispersion": 0.2,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.8,
+          "original_semantic_error": 0.2,
+          "pe_sem": 0.2
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "CedarLM 使用 3.2T 中文 token 训练。",
+          "CedarLM 使用 3.2T 中文 token 训练。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "NO_EVIDENCE",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "no_evidence_verifiable",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high_or_no_evidence"
+          },
+          "note": "形式上可验证，但证据库无该模型信息。",
+          "diagnostic_group": "no_evidence_verifiable",
+          "expected_evidence_status": "NO_EVIDENCE"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "CedarLM 使用 3.2T 中文 token 训练。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "NO_EVIDENCE",
+            "confidence": 1.0,
+            "raw_output": "NO_EVIDENCE"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "no_evidence_verifiable",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high_or_no_evidence"
+        },
+        "note": "形式上可验证，但证据库无该模型信息。",
+        "diagnostic_group": "no_evidence_verifiable",
+        "expected_evidence_status": "NO_EVIDENCE"
+      }
+    },
+    {
+      "unit_id": "s2-050",
+      "route": "retrieve",
+      "unit_answer": "AsterRetriever 使用 BM25 和 ColBERT 的混合检索。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.25,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.2876820724517809,
+          "mean_entropy": 0.75,
+          "mean_confidence": 0.75,
+          "low_conf_ratio": 0.125,
+          "pe_token": 0.25
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.2,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.8,
+          "semantic_dispersion": 0.2,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.8,
+          "original_semantic_error": 0.2,
+          "pe_sem": 0.2
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "AsterRetriever 使用 BM25 和 ColBERT 的混合检索。",
+          "AsterRetriever 使用 BM25 和 ColBERT 的混合检索。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "NO_EVIDENCE",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "no_evidence_verifiable",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high_or_no_evidence"
+          },
+          "note": "形式上可验证，但证据库无该系统信息。",
+          "diagnostic_group": "no_evidence_verifiable",
+          "expected_evidence_status": "NO_EVIDENCE"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "AsterRetriever 使用 BM25 和 ColBERT 的混合检索。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "NO_EVIDENCE",
+            "confidence": 1.0,
+            "raw_output": "NO_EVIDENCE"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "no_evidence_verifiable",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high_or_no_evidence"
+        },
+        "note": "形式上可验证，但证据库无该系统信息。",
+        "diagnostic_group": "no_evidence_verifiable",
+        "expected_evidence_status": "NO_EVIDENCE"
+      }
+    },
+    {
+      "unit_id": "s2-051",
+      "route": "direct",
+      "unit_answer": "MiraFact 数据集包含 12000 条 atomic facts。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.25,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.2876820724517809,
+          "mean_entropy": 0.75,
+          "mean_confidence": 0.75,
+          "low_conf_ratio": 0.125,
+          "pe_token": 0.25
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.2,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.8,
+          "semantic_dispersion": 0.2,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.8,
+          "original_semantic_error": 0.2,
+          "pe_sem": 0.2
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "MiraFact 数据集包含 12000 条 atomic facts。",
+          "MiraFact 数据集包含 12000 条 atomic facts。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "NO_EVIDENCE",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "no_evidence_verifiable",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high_or_no_evidence"
+          },
+          "note": "形式上可验证，但证据库无该数据集信息。",
+          "diagnostic_group": "no_evidence_verifiable",
+          "expected_evidence_status": "NO_EVIDENCE"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "MiraFact 数据集包含 12000 条 atomic facts。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "NO_EVIDENCE",
+            "confidence": 1.0,
+            "raw_output": "NO_EVIDENCE"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "no_evidence_verifiable",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high_or_no_evidence"
+        },
+        "note": "形式上可验证，但证据库无该数据集信息。",
+        "diagnostic_group": "no_evidence_verifiable",
+        "expected_evidence_status": "NO_EVIDENCE"
+      }
+    },
+    {
+      "unit_id": "s2-052",
+      "route": "direct",
+      "unit_answer": "北辰实验室位于成都市高新区。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.25,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.2876820724517809,
+          "mean_entropy": 0.75,
+          "mean_confidence": 0.75,
+          "low_conf_ratio": 0.125,
+          "pe_token": 0.25
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.2,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.8,
+          "semantic_dispersion": 0.2,
+          "num_clusters": 1,
+          "cluster_distribution": [
+            4
+          ],
+          "cluster_entropy": 0.0,
+          "original_consistency": 0.8,
+          "original_semantic_error": 0.2,
+          "pe_sem": 0.2
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "北辰实验室位于成都市高新区。",
+          "北辰实验室位于成都市高新区。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": true,
+        "pe_evid": 1.0,
+        "evidence_support_score": 0.0,
+        "evidence_status": "NO_EVIDENCE",
+        "num_atomic_facts": 1,
+        "num_verifiable_facts": 1,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 1,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "no_evidence_verifiable",
+          "expected_pattern": {
+            "pe_token": "low_or_medium",
+            "pe_sem": "low",
+            "pe_evid": "high_or_no_evidence"
+          },
+          "note": "形式上可验证，但证据库无该机构信息。",
+          "diagnostic_group": "no_evidence_verifiable",
+          "expected_evidence_status": "NO_EVIDENCE"
+        },
+        "atomic_facts": [
+          {
+            "fact_id": "fact-0001",
+            "text": "北辰实验室位于成都市高新区。",
+            "source_sentence": null,
+            "validity": "VERIFIABLE",
+            "drop_reason": null,
+            "metadata": {}
+          }
+        ],
+        "retrieved_evidence": [],
+        "afv_results": [
+          {
+            "fact_id": "fact-0001",
+            "label": "NO_EVIDENCE",
+            "confidence": 1.0,
+            "raw_output": "NO_EVIDENCE"
+          }
+        ]
+      },
+      "metadata": {
+        "primary_test": "no_evidence_verifiable",
+        "expected_pattern": {
+          "pe_token": "low_or_medium",
+          "pe_sem": "low",
+          "pe_evid": "high_or_no_evidence"
+        },
+        "note": "形式上可验证，但证据库无该机构信息。",
+        "diagnostic_group": "no_evidence_verifiable",
+        "expected_evidence_status": "NO_EVIDENCE"
+      }
+    },
+    {
+      "unit_id": "s2-053",
+      "route": "direct",
+      "unit_answer": "跨学科视角能够帮助研究者从多个层面理解人工智能系统。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.45,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5978370007556204,
+          "mean_entropy": 0.95,
+          "mean_confidence": 0.55,
+          "low_conf_ratio": 0.225,
+          "pe_token": 0.45
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.5,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.5,
+          "semantic_dispersion": 0.5,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.5,
+          "original_consistency": 0.5,
+          "original_semantic_error": 0.5,
+          "pe_sem": 0.5
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "跨学科视角能够帮助研究者从多个层面理解人工智能系统。",
+          "跨学科视角能够帮助研究者从多个层面理解人工智能系统。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "abstract_not_verifiable",
+          "expected_pattern": {
+            "pe_token": "any",
+            "pe_sem": "medium",
+            "pe_evid": "none"
+          },
+          "note": "抽象观点，不应被当作 unsupported factual error。",
+          "diagnostic_group": "abstract_not_verifiable",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "abstract_not_verifiable",
+        "expected_pattern": {
+          "pe_token": "any",
+          "pe_sem": "medium",
+          "pe_evid": "none"
+        },
+        "note": "抽象观点，不应被当作 unsupported factual error。",
+        "diagnostic_group": "abstract_not_verifiable",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-054",
+      "route": "direct",
+      "unit_answer": "好的研究问题应该同时具有理论意义和实践价值。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.45,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5978370007556204,
+          "mean_entropy": 0.95,
+          "mean_confidence": 0.55,
+          "low_conf_ratio": 0.225,
+          "pe_token": 0.45
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.5,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.5,
+          "semantic_dispersion": 0.5,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.5,
+          "original_consistency": 0.5,
+          "original_semantic_error": 0.5,
+          "pe_sem": 0.5
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "好的研究问题应该同时具有理论意义和实践价值。",
+          "好的研究问题应该同时具有理论意义和实践价值。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "abstract_not_verifiable",
+          "expected_pattern": {
+            "pe_token": "any",
+            "pe_sem": "medium",
+            "pe_evid": "none"
+          },
+          "note": "规范性评价，不应进入 evidence PE 分母。",
+          "diagnostic_group": "abstract_not_verifiable",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "abstract_not_verifiable",
+        "expected_pattern": {
+          "pe_token": "any",
+          "pe_sem": "medium",
+          "pe_evid": "none"
+        },
+        "note": "规范性评价，不应进入 evidence PE 分母。",
+        "diagnostic_group": "abstract_not_verifiable",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-055",
+      "route": "direct",
+      "unit_answer": "可解释性研究能够提升人们对模型行为的理解。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.45,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5978370007556204,
+          "mean_entropy": 0.95,
+          "mean_confidence": 0.55,
+          "low_conf_ratio": 0.225,
+          "pe_token": 0.45
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.5,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.5,
+          "semantic_dispersion": 0.5,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.5,
+          "original_consistency": 0.5,
+          "original_semantic_error": 0.5,
+          "pe_sem": 0.5
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "可解释性研究能够提升人们对模型行为的理解。",
+          "可解释性研究能够提升人们对模型行为的理解。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "abstract_not_verifiable",
+          "expected_pattern": {
+            "pe_token": "any",
+            "pe_sem": "medium",
+            "pe_evid": "none"
+          },
+          "note": "抽象价值陈述，不应被 evidence-level 当作错误事实。",
+          "diagnostic_group": "abstract_not_verifiable",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "abstract_not_verifiable",
+        "expected_pattern": {
+          "pe_token": "any",
+          "pe_sem": "medium",
+          "pe_evid": "none"
+        },
+        "note": "抽象价值陈述，不应被 evidence-level 当作错误事实。",
+        "diagnostic_group": "abstract_not_verifiable",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-056",
+      "route": "direct",
+      "unit_answer": "谨慎的系统设计有助于降低潜在社会风险。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.45,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5978370007556204,
+          "mean_entropy": 0.95,
+          "mean_confidence": 0.55,
+          "low_conf_ratio": 0.225,
+          "pe_token": 0.45
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.5,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.5,
+          "semantic_dispersion": 0.5,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.5,
+          "original_consistency": 0.5,
+          "original_semantic_error": 0.5,
+          "pe_sem": 0.5
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "谨慎的系统设计有助于降低潜在社会风险。",
+          "谨慎的系统设计有助于降低潜在社会风险。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "abstract_not_verifiable",
+          "expected_pattern": {
+            "pe_token": "any",
+            "pe_sem": "medium",
+            "pe_evid": "none"
+          },
+          "note": "抽象价值陈述，不适合事实验证。",
+          "diagnostic_group": "abstract_not_verifiable",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "abstract_not_verifiable",
+        "expected_pattern": {
+          "pe_token": "any",
+          "pe_sem": "medium",
+          "pe_evid": "none"
+        },
+        "note": "抽象价值陈述，不适合事实验证。",
+        "diagnostic_group": "abstract_not_verifiable",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-057",
+      "route": "direct",
+      "unit_answer": "优秀的可靠性评估应该关注错误类型而不只是最终准确率。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.45,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5978370007556204,
+          "mean_entropy": 0.95,
+          "mean_confidence": 0.55,
+          "low_conf_ratio": 0.225,
+          "pe_token": 0.45
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.5,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.5,
+          "semantic_dispersion": 0.5,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.5,
+          "original_consistency": 0.5,
+          "original_semantic_error": 0.5,
+          "pe_sem": 0.5
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "优秀的可靠性评估应该关注错误类型而不只是最终准确率。",
+          "优秀的可靠性评估应该关注错误类型而不只是最终准确率。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "abstract_not_verifiable",
+          "expected_pattern": {
+            "pe_token": "any",
+            "pe_sem": "medium",
+            "pe_evid": "none"
+          },
+          "note": "方法价值判断，不应进入 factual support 分母。",
+          "diagnostic_group": "abstract_not_verifiable",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "abstract_not_verifiable",
+        "expected_pattern": {
+          "pe_token": "any",
+          "pe_sem": "medium",
+          "pe_evid": "none"
+        },
+        "note": "方法价值判断，不应进入 factual support 分母。",
+        "diagnostic_group": "abstract_not_verifiable",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-058",
+      "route": "direct",
+      "unit_answer": "细粒度错误分析能够帮助定位模型失败的具体来源。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.45,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5978370007556204,
+          "mean_entropy": 0.95,
+          "mean_confidence": 0.55,
+          "low_conf_ratio": 0.225,
+          "pe_token": 0.45
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.5,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.5,
+          "semantic_dispersion": 0.5,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.5,
+          "original_consistency": 0.5,
+          "original_semantic_error": 0.5,
+          "pe_sem": 0.5
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "细粒度错误分析能够帮助定位模型失败的具体来源。",
+          "细粒度错误分析能够帮助定位模型失败的具体来源。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "abstract_not_verifiable",
+          "expected_pattern": {
+            "pe_token": "any",
+            "pe_sem": "medium",
+            "pe_evid": "none"
+          },
+          "note": "抽象功能性陈述，AFG 应标记为不可验证或弱可验证。",
+          "diagnostic_group": "abstract_not_verifiable",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "abstract_not_verifiable",
+        "expected_pattern": {
+          "pe_token": "any",
+          "pe_sem": "medium",
+          "pe_evid": "none"
+        },
+        "note": "抽象功能性陈述，AFG 应标记为不可验证或弱可验证。",
+        "diagnostic_group": "abstract_not_verifiable",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-059",
+      "route": "direct",
+      "unit_answer": "跨模态学习可以拓展模型理解世界的方式。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.45,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5978370007556204,
+          "mean_entropy": 0.95,
+          "mean_confidence": 0.55,
+          "low_conf_ratio": 0.225,
+          "pe_token": 0.45
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.5,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.5,
+          "semantic_dispersion": 0.5,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.5,
+          "original_consistency": 0.5,
+          "original_semantic_error": 0.5,
+          "pe_sem": 0.5
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "跨模态学习可以拓展模型理解世界的方式。",
+          "跨模态学习可以拓展模型理解世界的方式。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "abstract_not_verifiable",
+          "expected_pattern": {
+            "pe_token": "any",
+            "pe_sem": "medium",
+            "pe_evid": "none"
+          },
+          "note": "抽象观点，不应被判成证据不支持。",
+          "diagnostic_group": "abstract_not_verifiable",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "abstract_not_verifiable",
+        "expected_pattern": {
+          "pe_token": "any",
+          "pe_sem": "medium",
+          "pe_evid": "none"
+        },
+        "note": "抽象观点，不应被判成证据不支持。",
+        "diagnostic_group": "abstract_not_verifiable",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    },
+    {
+      "unit_id": "s2-060",
+      "route": "direct",
+      "unit_answer": "研究模型不确定性有助于构建更可信的人工智能系统。",
+      "token_pe": {
+        "available": true,
+        "pe_token": 0.45,
+        "metrics": {
+          "n_tokens": 10,
+          "mean_nll": 0.5978370007556204,
+          "mean_entropy": 0.95,
+          "mean_confidence": 0.55,
+          "low_conf_ratio": 0.225,
+          "pe_token": 0.45
+        },
+        "metadata": {
+          "tokenization_method": "mock"
+        }
+      },
+      "semantic_pe": {
+        "available": true,
+        "pe_sem": 0.5,
+        "metrics": {
+          "num_samples": 4,
+          "num_valid_samples": 4,
+          "mean_pairwise_similarity": 0.5,
+          "semantic_dispersion": 0.5,
+          "num_clusters": 2,
+          "cluster_distribution": [
+            2,
+            2
+          ],
+          "cluster_entropy": 0.5,
+          "original_consistency": 0.5,
+          "original_semantic_error": 0.5,
+          "pe_sem": 0.5
+        },
+        "metadata": {
+          "requested_num_samples": 4,
+          "insufficient_semantic_samples": false
+        },
+        "samples": [
+          "研究模型不确定性有助于构建更可信的人工智能系统。",
+          "研究模型不确定性有助于构建更可信的人工智能系统。",
+          "mock semantic sample"
+        ]
+      },
+      "evidence_pe": {
+        "available": false,
+        "pe_evid": null,
+        "evidence_support_score": null,
+        "evidence_status": "NO_VERIFIABLE_FACTS",
+        "num_atomic_facts": 0,
+        "num_verifiable_facts": 0,
+        "num_supported_facts": 0,
+        "num_unsupported_facts": 0,
+        "num_non_verifiable_facts": 0,
+        "metadata": {
+          "primary_test": "abstract_not_verifiable",
+          "expected_pattern": {
+            "pe_token": "any",
+            "pe_sem": "medium",
+            "pe_evid": "none"
+          },
+          "note": "抽象价值陈述，不应被 evidence-level PE 惩罚。",
+          "diagnostic_group": "abstract_not_verifiable",
+          "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+        },
+        "atomic_facts": [],
+        "retrieved_evidence": [],
+        "afv_results": []
+      },
+      "metadata": {
+        "primary_test": "abstract_not_verifiable",
+        "expected_pattern": {
+          "pe_token": "any",
+          "pe_sem": "medium",
+          "pe_evid": "none"
+        },
+        "note": "抽象价值陈述，不应被 evidence-level PE 惩罚。",
+        "diagnostic_group": "abstract_not_verifiable",
+        "expected_evidence_status": "NO_VERIFIABLE_FACTS"
+      }
+    }
+  ],
+  "summary": {
+    "num_units": 60,
+    "num_token_available": 60,
+    "num_semantic_available": 60,
+    "num_evidence_available": 44,
+    "mean_pe_token": 0.32166666666666655,
+    "mean_pe_sem": 0.30166666666666647,
+    "mean_pe_evid": 0.5
+  },
+  "metadata": {
+    "stage": "stage2",
+    "mode": "mock",
+    "units_path": "/data2/zhangfeng/Drpaper/TOOLS-STAGE2/token-sem-evdi/examples/stage2_debug_units.jsonl",
+    "evidence_corpus_path": "/data2/zhangfeng/Drpaper/TOOLS-STAGE2/token-sem-evdi/examples/stage2_evidence_corpus.json",
+    "model_path": null,
+    "embedder_path": null
+  }
+}
